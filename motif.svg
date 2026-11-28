@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+<!-- The store art's look: the icon's d and p scattered in a darker yellow,
+     each its own strength. Behind every page's header (style.css). -->
+<defs>
+<path id="s" d="M32.5 50.0 L32.8 49.4 L33.0 48.8 L33.0 48.0 L32.8 47.2 L32.4 46.4 L31.8 45.7 L31.0 45.1 L30.0 44.6 L28.9 44.4 L27.7 44.4 L26.4 44.6 L25.2 45.2 L24.0 46.0 L23.0 47.1 L22.3 48.5 L21.8 50.0 L21.6 51.7 L21.7 53.4 L22.2 55.2 L23.1 56.9 L24.4 58.4 L26.0 59.6 L27.9 60.6 L30.0 61.1 L32.2 61.3 L34.5 60.9 L36.8 60.1 L38.9 58.9 L40.7 57.2 L42.3 55.1 L43.4 52.7 L44.0 50.0 L44.0 16.0"/>
+<use id="d" href="#s" transform="translate(-33 -39)"/>
+<use id="p" href="#s" transform="translate(-67 -61) rotate(180 50 50)"/>
+</defs>
+<g fill="none" stroke="#E8AC1C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<use href="#p" transform="translate(18 34) rotate(6) scale(0.65)" opacity="0.66"/>
+<use href="#p" transform="translate(90 33) rotate(-16) scale(0.64)" opacity="0.40"/>
+<use href="#d" transform="translate(181 40) rotate(16) scale(0.74)" opacity="0.88"/>
+<use href="#p" transform="translate(265 35) rotate(17) scale(0.56)" opacity="0.63"/>
+<use href="#d" transform="translate(326 27) rotate(16) scale(0.57)" opacity="0.59"/>
+<use href="#p" transform="translate(418 39) rotate(18) scale(0.61)" opacity="0.32"/>
+<use href="#p" transform="translate(487 35) rotate(13) scale(0.74)" opacity="0.81"/>
+<use href="#d" transform="translate(587 29) rotate(10) scale(0.61)" opacity="0.36"/>
+<use href="#p" transform="translate(669 31) rotate(2) scale(0.57)" opacity="0.33"/>
+<use href="#d" transform="translate(66 92) rotate(8) scale(0.63)" opacity="0.73"/>
+<use href="#p" transform="translate(137 99) rotate(21) scale(0.61)" opacity="0.37"/>
+<use href="#d" transform="translate(215 106) rotate(-14) scale(0.60)" opacity="0.38"/>
+<use href="#p" transform="translate(286 103) rotate(21) scale(0.66)" opacity="0.58"/>
+<use href="#d" transform="translate(370 102) rotate(4) scale(0.68)" opacity="0.39"/>
+<use href="#p" transform="translate(457 92) rotate(15) scale(0.61)" opacity="0.83"/>
+<use href="#d" transform="translate(531 96) rotate(-20) scale(0.74)" opacity="0.44"/>
+<use href="#p" transform="translate(612 102) rotate(-4) scale(0.63)" opacity="0.36"/>
+<use href="#p" transform="translate(691 100) rotate(16) scale(0.63)" opacity="0.68"/>
+<use href="#d" transform="translate(8 164) rotate(2) scale(0.59)" opacity="0.41"/>
+<use href="#d" transform="translate(113 168) rotate(-10) scale(0.59)" opacity="0.68"/>
+<use href="#p" transform="translate(182 166) rotate(8) scale(0.67)" opacity="0.56"/>
+<use href="#p" transform="translate(247 154) rotate(-7) scale(0.69)" opacity="0.55"/>
+<use href="#p" transform="translate(337 170) rotate(-4) scale(0.65)" opacity="0.86"/>
+<use href="#p" transform="translate(435 156) rotate(13) scale(0.68)" opacity="0.68"/>
+<use href="#d" transform="translate(486 157) rotate(-21) scale(0.57)" opacity="0.56"/>
+<use href="#p" transform="translate(572 154) rotate(1) scale(0.66)" opacity="0.88"/>
+<use href="#p" transform="translate(647 156) rotate(-1) scale(0.68)" opacity="0.72"/>
+<use href="#d" transform="translate(63 221) rotate(-21) scale(0.65)" opacity="0.53"/>
+<use href="#d" transform="translate(134 219) rotate(8) scale(0.57)" opacity="0.50"/>
+<use href="#p" transform="translate(208 220) rotate(12) scale(0.63)" opacity="0.35"/>
+<use href="#d" transform="translate(314 232) rotate(-1) scale(0.62)" opacity="0.72"/>
+<use href="#p" transform="translate(393 234) rotate(-21) scale(0.72)" opacity="0.65"/>
+<use href="#d" transform="translate(464 225) rotate(16) scale(0.57)" opacity="0.37"/>
+<use href="#p" transform="translate(528 223) rotate(-1) scale(0.63)" opacity="0.75"/>
+<use href="#d" transform="translate(623 226) rotate(11) scale(0.70)" opacity="0.34"/>
+<use href="#d" transform="translate(703 227) rotate(22) scale(0.58)" opacity="0.77"/>
+</g>
+</svg>
