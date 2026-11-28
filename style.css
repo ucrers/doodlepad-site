@@ -36,6 +36,30 @@ body {
 main { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }
 
 header { display: flex; align-items: center; gap: 16px; }
+/* The page's language: top right, apart from the page menu; a tap opens
+   the list of languages (no script: <details>). */
+.lang { margin-left: auto; align-self: flex-start; flex-shrink: 0; position: relative; }
+.lang summary {
+  list-style: none; cursor: pointer;
+  font-weight: 700; font-size: 14px; color: var(--ink);
+  padding: 4px 12px; border-radius: 999px;
+  border: 2px solid var(--line); background: var(--card);
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: " ▾"; }
+.lang[open] summary { background: var(--sun); color: #26262C; }
+.lang ul {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 3;
+  list-style: none; margin: 0; padding: 6px; min-width: 130px;
+  background: var(--card); border: 2px solid var(--line); border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+.lang a {
+  display: block; padding: 6px 10px; border-radius: 9px;
+  font-weight: 700; font-size: 14px; text-decoration: none; color: var(--ink);
+}
+.lang a[aria-current="page"]::after { content: " ✓"; }
+.lang a:hover { background: var(--paper); }
 .badge {
   flex: none; width: 56px; height: 56px; border-radius: 16px;
   background: var(--sun); border: 2.5px solid var(--line);
