@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Guida di Doodlepad</title>
+  <meta name="description" content="Come usare Doodlepad, la lavagna per iPhone e iPad: disegno, selezione, testo, forme, mappe mentali, livelli, pagine, PDF, esportazione e altro.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" hreflang="en" href="guide.html">
+  <link rel="alternate" hreflang="de" href="guide-de.html">
+  <link rel="alternate" hreflang="es" href="guide-es.html">
+  <link rel="alternate" hreflang="fr" href="guide-fr.html">
+  <link rel="alternate" hreflang="pt-BR" href="guide-pt.html">
+  <link rel="alternate" hreflang="tr" href="guide-tr.html">
+</head>
+<body class="docs">
+<nav class="sidebar" id="sidebar" aria-label="Indice della guida">
+  <button class="sidebar-toggle" type="button" aria-expanded="false" aria-controls="side-toc">
+    <span>Indice <span class="sidebar-now"></span></span>
+    <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5 L7 9 L11 5"/></svg>
+  </button>
+  <p class="toc-title">Guida</p>
+  <input class="side-search" type="search" placeholder="Cerca nella guida" aria-label="Cerca nella guida" autocomplete="off">
+  <ul class="side-toc" id="side-toc">
+    <li><a href="#start">Per iniziare</a></li>
+    <li><a href="#basics">Le basi</a></li>
+    <li><a href="#boards">Lavagne, carta e pagine</a></li>
+    <li><a href="#pen">Penna ed evidenziatore</a></li>
+    <li><a href="#eraser">Gomma</a></li>
+    <li><a href="#pick">Selezionare e spostare</a></li>
+    <li><a href="#actions">Barra delle azioni e menu a pressione</a></li>
+    <li><a href="#text">Testo e note adesive</a></li>
+    <li><a href="#add">Il pulsante ＋</a></li>
+    <li><a href="#shapes">Forme</a></li>
+    <li><a href="#images">Immagini</a></li>
+    <li><a href="#mindmaps">Mappe mentali</a></li>
+    <li><a href="#math">Formule matematiche</a></li>
+    <li><a href="#ruler">Righello</a></li>
+    <li><a href="#autoscroll">Auto-scroll</a></li>
+    <li><a href="#pencil">Apple Pencil</a></li>
+    <li><a href="#layers">Livelli</a></li>
+    <li><a href="#export">Esportare</a></li>
+    <li><a href="#home">La schermata iniziale</a></li>
+    <li><a href="#settings">Impostazioni</a></li>
+    <li><a href="#pro">Doodlepad Pro</a></li>
+    <li class="side-sep" aria-hidden="true"></li>
+    <li><a class="page" href="./">Assistenza</a></li>
+    <li><a class="page" href="privacy-it.html">Informativa sulla privacy</a></li>
+    <li><a class="page" href="impressum.html">Impressum</a></li>
+  </ul>
+</nav>
+<main>
+  <header>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="12 12 76 76"><path d="M32.5 50.0 L32.8 49.4 L33.0 48.8 L33.0 48.0 L32.8 47.2 L32.4 46.4 L31.8 45.7 L31.0 45.1 L30.0 44.6 L28.9 44.4 L27.7 44.4 L26.4 44.6 L25.2 45.2 L24.0 46.0 L23.0 47.1 L22.3 48.5 L21.8 50.0 L21.6 51.7 L21.7 53.4 L22.2 55.2 L23.1 56.9 L24.4 58.4 L26.0 59.6 L27.9 60.6 L30.0 61.1 L32.2 61.3 L34.5 60.9 L36.8 60.1 L38.9 58.9 L40.7 57.2 L42.3 55.1 L43.4 52.7 L44.0 50.0 L44.0 16.0"/><path transform="rotate(180 50 50)" d="M32.5 50.0 L32.8 49.4 L33.0 48.8 L33.0 48.0 L32.8 47.2 L32.4 46.4 L31.8 45.7 L31.0 45.1 L30.0 44.6 L28.9 44.4 L27.7 44.4 L26.4 44.6 L25.2 45.2 L24.0 46.0 L23.0 47.1 L22.3 48.5 L21.8 50.0 L21.6 51.7 L21.7 53.4 L22.2 55.2 L23.1 56.9 L24.4 58.4 L26.0 59.6 L27.9 60.6 L30.0 61.1 L32.2 61.3 L34.5 60.9 L36.8 60.1 L38.9 58.9 L40.7 57.2 L42.3 55.1 L43.4 52.7 L44.0 50.0 L44.0 16.0"/></svg>
+    </div>
+    <div>
+      <h1>Guida di Doodlepad</h1>
+      <p class="lead">Tutto quello che fa Doodlepad, passo dopo passo.</p>
+    </div>
+    <details class="lang">
+      <summary aria-label="Lingua">Italiano</summary>
+      <ul>
+        <li><a href="guide.html" hreflang="en" lang="en">English</a></li>
+        <li><a href="guide-de.html" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="guide-es.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="guide-fr.html" hreflang="fr" lang="fr">Français</a></li>
+        <li><a href="guide-it.html" aria-current="page">Italiano</a></li>
+        <li><a href="guide-pt.html" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+        <li><a href="guide-tr.html" hreflang="tr" lang="tr">Türkçe</a></li>
+      </ul>
+    </details>
+  </header>
+
+  <p class="search-empty" hidden>Nessun risultato. Prova un'altra parola.</p>
+
+  <section id="start" class="card">
+    <h2>Per iniziare</h2>
+    <ol>
+      <li>Nella schermata iniziale, tocca ＋ sulla scheda <span class="ui">Nuova lavagna</span>.</li>
+      <li>Disegna con la penna. Con due dita sposti e ingrandisci.</li>
+      <li>Tocca di nuovo la <span class="ui">Penna</span> per colore, dimensione e punta.</li>
+      <li>Tieni premuto qualsiasi cosa per selezionarla. Trascinala, oppure rilascia per Copia, Elimina e altro.</li>
+    </ol>
+  </section>
+
+  <section id="basics">
+    <h2>Le basi</h2>
+    <p class="intro">Tocca uno strumento per usarlo. Toccalo di nuovo per le sue impostazioni.</p>
+    <ul>
+      <li><strong>Strumenti:</strong> <span class="ui">Penna</span> <span class="ui">Evidenziatore</span> <span class="ui">Gomma</span> <span class="ui">Testo</span> <span class="ui">Seleziona</span> <span class="ui">Mano</span> e il <span class="ui">＋</span> rosso. In basso in verticale, nella barra in alto in orizzontale.</li>
+      <li>Le impostazioni si chiudono da sole dopo circa un secondo di disegno, così non ti intralciano.</li>
+      <li>In verticale, la freccia alla fine della barra degli strumenti la nasconde.</li>
+    </ul>
+    <h3>Gesti</h3>
+    <table class="keys">
+      <tr><th scope="row">Due dita</th><td>Spostare, ingrandire e ruotare la lavagna</td></tr>
+      <tr><th scope="row">Tocco con due dita</th><td>Annulla</td></tr>
+      <tr><th scope="row">Tocco con tre dita</th><td>Ripeti</td></tr>
+      <tr><th scope="row">Tenere premuto un elemento</th><td>Selezionarlo</td></tr>
+      <tr><th scope="row">Mano, un dito</th><td>Spostare la lavagna</td></tr>
+      <tr><th scope="row">Mano, dito fermo per un attimo, poi scorri</th><td>Su ingrandisce, giù riduce</td></tr>
+      <tr><th scope="row">Mano, doppio tocco</th><td>Passare al 100% o al 200%</td></tr>
+    </table>
+    <h3>La barra in alto</h3>
+    <table class="keys">
+      <tr><th scope="row">Zoom</th><td>Tocco: 100%. Al 100%, tocco: vedi tutto (su una lavagna con fogli: un foglio intero). Lo zoom va dal 5% al 4000%.</td></tr>
+      <tr><th scope="row">Angolo</th><td>Tocco: raddrizza la lavagna. Pressione prolungata: blocca la rotazione.</td></tr>
+      <tr><th scope="row">Annulla, Ripeti</th><td>Le frecce.</td></tr>
+      <tr><th scope="row"><span class="ui">Livelli</span></th><td>Vedi <a href="#layers">Livelli</a>.</td></tr>
+      <tr><th scope="row"><span class="ui">⋯</span></th><td>Nome della lavagna, carta, esportazione e Impostazioni.</td></tr>
+    </table>
+    <p class="tip"><strong>Suggerimento:</strong> la prima volta che arrivi a uno strumento o a una funzione, un breve suggerimento te lo spiega. Ogni suggerimento compare una volta sola.</p>
+    <p class="note">Doodlepad richiede iOS 17 o versioni successive, su iPhone o iPad.</p>
+  </section>
+
+  <section id="boards">
+    <h2>Lavagne, carta e pagine</h2>
+    <p class="intro">Una lavagna è infinita oppure fatta di fogli. Lo scegli una volta, quando la crei.</p>
+    <h3>Creare una lavagna</h3>
+    <ul>
+      <li>Tocca il ＋ giallo sulla scheda <span class="ui">Nuova lavagna</span>. Si apre con l'ultima carta che hai scelto.</li>
+      <li>Per un'altra carta, tocca la parte bassa della scheda: <strong>Infinita</strong>, oppure fogli <strong>A4</strong>, <strong>A5</strong>, <strong>Lettera US</strong>, <strong>16:9</strong> o <strong>Scheda</strong>. Spunta <span class="ui">Orizzontale</span> per fogli in orizzontale.</li>
+      <li><span class="ui">Da un PDF</span><span class="pro">Pro</span> trasforma ogni pagina del PDF in un foglio su cui scrivere. Il PDF stesso non cambia mai.</li>
+    </ul>
+    <h3>Carta</h3>
+    <p>In <span class="path">⋯ → Carta</span>:</p>
+    <table class="keys">
+      <tr><th scope="row">Motivo</th><td>Liscia, Puntini, Righe, Quadretti o Millimetrata. Segue lo zoom, così la tua scrittura resta sulla riga.</td></tr>
+      <tr><th scope="row">Colore</th><td>Crema, Bianco, Grigio, Giallo o Blu. Su una lavagna da PDF si vede solo sulle pagine vuote.</td></tr>
+    </table>
+    <h3>Pagine</h3>
+    <ul>
+      <li><span class="ui">+ Pagina</span> sotto l'ultimo foglio ne aggiunge uno. <span class="ui">+ PDF</span><span class="pro">Pro</span> aggiunge le pagine di un PDF.</li>
+      <li>Pulsanti in alto a destra di ogni foglio: sposta su o giù, aggiungi una pagina sotto, duplica e ✕ per eliminare (poi <span class="ui">Elimina</span>).</li>
+      <li>La penna disegna solo sui fogli. Trascina qualcosa oltre il bordo di un foglio e passa al foglio successivo.</li>
+    </ul>
+  </section>
+
+  <section id="pen">
+    <h2>Penna ed evidenziatore</h2>
+    <p class="intro">Tocca la <span class="ui">Penna</span> quando è già scelta per aprire la sua scheda.</p>
+    <table class="keys">
+      <tr><th scope="row">Colore</th><td>Colori pronti, oppure <span class="ui">Il tuo colore</span>: tonalità, saturazione, luminosità o un codice hex. Il ＋ sotto <strong>Salvati</strong> ne conserva uno; tienilo premuto, poi Elimina, per toglierlo.</td></tr>
+      <tr><th scope="row">Dimensione, Opacità</th><td>Anche le dimensioni si possono salvare con ＋.</td></tr>
+      <tr><th scope="row">Punta</th><td><strong>Sottile</strong> resta uniforme. <strong>A sfera</strong> e <strong>Stilografica</strong> diventano più spesse, <strong>Matita</strong> più scura, quando premi di più con l'Apple Pencil.</td></tr>
+      <tr><th scope="row">Levigatura</th><td>No, Leggera, Media o Forte: più è forte, più leviga le linee tremolanti.</td></tr>
+      <tr><th scope="row">Righello, Auto-scroll</th><td>Vedi <a href="#ruler">Righello</a> e <a href="#autoscroll">Auto-scroll</a>.</td></tr>
+      <tr><th scope="row">Perfeziona</th><td>Forme perfette, qui sotto.</td></tr>
+    </table>
+    <h3>Forme perfette</h3>
+    <ol>
+      <li>Disegna una linea, un rettangolo, un triangolo o un cerchio.</li>
+      <li>Alla fine tieni ferma la penna per un attimo: diventa una forma perfetta.</li>
+      <li>Tieni la penna appoggiata e muovila per ridimensionare o ruotare la forma, o per orientare una linea.</li>
+    </ol>
+    <p>Una linea mostra la sua <strong>lunghezza</strong> e il suo <strong>angolo</strong> mentre la tieni. Non vuoi le forme perfette? Disattiva <span class="ui">Perfeziona</span>.</p>
+    <h3>L'evidenziatore</h3>
+    <p>Un evidenziatore trasparente con colore, dimensione e opacità propri. Righello e auto-scroll funzionano anche con lui.</p>
+  </section>
+
+  <section id="eraser">
+    <h2>Gomma</h2>
+    <p class="intro">La gomma cancella solo l'inchiostro, mai note, forme o immagini.</p>
+    <table class="keys">
+      <tr><th scope="row">Cancella</th><td><strong>Area</strong> cancella solo la parte su cui passi. <strong>Tratto intero</strong> cancella tutta la linea.</td></tr>
+      <tr><th scope="row">Livelli</th><td><strong>Tutti i livelli</strong> o <strong>Solo livello attivo</strong> (un piccolo segno arancione sul pulsante).</td></tr>
+      <tr><th scope="row">Dimensione</th><td>La dimensione del cerchio. Resta uguale a qualsiasi zoom.</td></tr>
+    </table>
+    <p class="note">I livelli nascosti e bloccati, e gli elementi bloccati, non vengono mai cancellati.</p>
+  </section>
+
+  <section id="pick">
+    <h2>Selezionare e spostare</h2>
+    <p class="intro">Tieni premuto qualsiasi cosa con un dito per selezionarla, con qualunque strumento tranne la Mano.</p>
+    <ul>
+      <li><strong>Tieni premuto un elemento</strong> e trascina per spostarlo.</li>
+      <li><strong>Tieni premuto uno spazio vuoto, poi trascina</strong> sulle cose per selezionarne diverse.</li>
+      <li><span class="ui">OK</span> (✕) o un tocco su uno spazio vuoto annulla la selezione.</li>
+      <li>Vicino al bordo dello schermo, la lavagna scorre insieme.</li>
+    </ul>
+    <p class="note">Per tenere premuto serve <span class="path">Impostazioni → Tieni premuto per selezionare</span> (attivo all'inizio). Funziona con il dito, non con l'Apple Pencil.</p>
+    <h3>Lo strumento Seleziona</h3>
+    <table class="keys">
+      <tr><th scope="row">Lazo</th><td><strong>Libero</strong>: disegna un anello. <strong>Rettangolo</strong>: trascina un rettangolo. <strong>Pennello</strong>: passa sopra le cose.</td></tr>
+      <tr><th scope="row">Dimensione</th><td>La larghezza del pennello.</td></tr>
+      <tr><th scope="row">Include</th><td>Inchiostro e oggetti, Solo inchiostro o Solo oggetti.</td></tr>
+      <tr><th scope="row">Livelli</th><td>Tutti i livelli o Solo livello attivo.</td></tr>
+      <tr><th scope="row">Selezione multipla</th><td>Mentre c'è qualcosa di selezionato, un tocco aggiunge alla selezione o toglie di nuovo.</td></tr>
+    </table>
+    <h3>Ridimensionare e ruotare</h3>
+    <table class="keys">
+      <tr><th scope="row">Angolo</th><td>Ridimensiona</td></tr>
+      <tr><th scope="row">Lato</th><td>Allunga in una direzione</td></tr>
+      <tr><th scope="row">Pomello tondo</th><td>Ruota</td></tr>
+      <tr><th scope="row">Pomello col lucchetto</th><td>Mantiene le proporzioni (testi e formule lo fanno sempre)</td></tr>
+      <tr><th scope="row">Linea o freccia</th><td>Nessun riquadro: trascina una delle due estremità</td></tr>
+    </table>
+    <ul>
+      <li>Le linee d'inchiostro si ingrossano con la selezione. <span class="ui">Mantieni spessore linee</span> nella barra delle azioni lo impedisce.</li>
+      <li>Linee guida rosse allineano le cose a ciò che hanno intorno. Si disattivano in <span class="path">Impostazioni → Allinea agli altri elementi</span>.</li>
+      <li>Ciò che è selezionato ha una sua scheda: l'inchiostro cambia colore, dimensione e opacità; più forme, o più testi, cambiano tutti insieme. Vedi <a href="#text">Testo</a>, <a href="#shapes">Forme</a>, <a href="#images">Immagini</a> e <a href="#math">Formule</a>.</li>
+    </ul>
+  </section>
+
+  <section id="actions">
+    <h2>La barra delle azioni e il menu a pressione</h2>
+    <p class="intro">Mentre c'è qualcosa di selezionato, la barra degli strumenti diventa la sua barra delle azioni.</p>
+    <h3>La barra delle azioni</h3>
+    <ul>
+      <li><span class="ui">OK</span> <span class="ui">Selezione multipla</span></li>
+      <li>Per un solo tipo: <span class="ui">Modifica testo</span> <span class="ui">Modifica formula</span> <span class="ui">Rimuovi sfondo</span> (un'immagine) <span class="ui">Aggiungi nota adesiva</span> (un nodo della mappa) <span class="ui">Stacca dalla mappa</span></li>
+      <li><span class="ui">Mantieni spessore linee</span> <span class="ui">Rifletti in orizzontale</span> <span class="ui">Rifletti in verticale</span></li>
+      <li><span class="ui">Porta in primo piano</span> <span class="ui">Porta sullo sfondo</span> (all'interno del livello dell'elemento) <span class="ui">Elimina</span></li>
+    </ul>
+    <h3>Il menu a pressione</h3>
+    <table class="keys">
+      <tr><th scope="row">Tieni premuta la selezione, poi rilascia</th><td><span class="ui">Copia</span> <span class="ui">Duplica</span> <span class="ui">Raggruppa</span> o <span class="ui">Separa</span> <span class="ui">Immagine IA</span> <span class="ui">Blocca</span> <span class="ui">Elimina</span></td></tr>
+      <tr><th scope="row">Tieni premuto uno spazio vuoto</th><td><span class="ui">Incolla</span> proprio lì, <span class="ui">Seleziona tutto</span>. Testo o immagine copiati in un'altra app: <span class="ui">Incolla testo</span> o <span class="ui">Incolla immagine</span>.</td></tr>
+    </table>
+    <ul>
+      <li>Un <strong>gruppo</strong> si seleziona e si sposta come una cosa sola.</li>
+      <li><strong>Blocca</strong> impedisce che un elemento venga spostato, modificato o cancellato. Tienilo premuto per <span class="ui">Sblocca</span> o <span class="ui">Copia</span>.</li>
+      <li>Le copie funzionano anche tra lavagne.</li>
+    </ul>
+  </section>
+
+  <section id="text">
+    <h2>Testo e note adesive</h2>
+    <p class="intro">Una nota adesiva è un testo con un colore di nota dietro.</p>
+    <ol>
+      <li>Scegli <span class="ui">Testo</span> e tocca la lavagna, oppure trascina un'area della dimensione che vuoi.</li>
+      <li>Tocca di nuovo il riquadro, o <span class="ui">Modifica testo</span>, per scrivere. Funziona anche il doppio tocco.</li>
+      <li><span class="ui">Fine scrittura</span> chiude la tastiera. Un riquadro lasciato vuoto sparisce.</li>
+    </ol>
+    <table class="keys">
+      <tr><th scope="row">Colore</th><td><strong>Testo</strong> per le lettere, <strong>Nota</strong> per lo sfondo (così il testo diventa una nota adesiva).</td></tr>
+      <tr><th scope="row">Font</th><td>Arrotondato, Semplice, A mano o Pennarello.</td></tr>
+      <tr><th scope="row">Dimensione</th><td>La dimensione delle lettere.</td></tr>
+      <tr><th scope="row">Stile</th><td>Grassetto, corsivo; a sinistra, al centro o a destra.</td></tr>
+    </table>
+    <ul>
+      <li>Gli angoli di un riquadro cambiano la sua area; le lettere mantengono la dimensione e vanno a capo all'interno.</li>
+      <li>Una nota adesiva si allunga quando il testo non ci sta più.</li>
+    </ul>
+  </section>
+
+  <section id="add">
+    <h2>Il pulsante ＋</h2>
+    <p class="intro">Le cose nuove arrivano già selezionate, al centro dello schermo, pronte da spostare.</p>
+    <table class="keys">
+      <tr><th scope="row">Forma</th><td>Vedi <a href="#shapes">Forme</a>.</td></tr>
+      <tr><th scope="row">Nota</th><td>Una nota su cui scrivere.</td></tr>
+      <tr><th scope="row">Mappa mentale</th><td>Vedi <a href="#mindmaps">Mappe mentali</a>.</td></tr>
+      <tr><th scope="row">Immagine, Fotocamera</th><td>Una foto dalla tua libreria, o una nuova.</td></tr>
+      <tr><th scope="row">Immagine IA</th><td>Vedi <a href="#images">Immagini</a>.</td></tr>
+      <tr><th scope="row">Matematica<span class="pro">Pro</span></th><td>Vedi <a href="#math">Formule matematiche</a>.</td></tr>
+    </table>
+  </section>
+
+  <section id="shapes">
+    <h2>Forme</h2>
+    <p class="intro"><span class="path">＋ → Forma</span>: Linea, Freccia, Rettangolo, Cerchio, Triangolo, Stella e Fumetto.</p>
+    <table class="keys">
+      <tr><th scope="row">Colore</th><td><strong>Contorno</strong> e <strong>Riempimento</strong>, ciascuno un colore o Niente. Il pulsante di collegamento tiene il riempimento uguale al contorno; un cursore ne regola la trasparenza.</td></tr>
+      <tr><th scope="row">Spessore</th><td>Lo spessore del contorno.</td></tr>
+      <tr><th scope="row">Angoli</th><td>Arrotonda un rettangolo o un fumetto.</td></tr>
+      <tr><th scope="row">Lati</th><td>Un triangolo fino a 12 lati.</td></tr>
+      <tr><th scope="row">Punte</th><td>Le punte di una stella.</td></tr>
+      <tr><th scope="row">Frecce</th><td>Punte di freccia: Niente, Fine, Inizio o Entrambe.</td></tr>
+    </table>
+  </section>
+
+  <section id="images">
+    <h2>Immagini</h2>
+    <ul>
+      <li><span class="path">＋ → Immagine</span> o <span class="path">＋ → Fotocamera</span>. La sua scheda regola l'opacità.</li>
+      <li><span class="ui">Rimuovi sfondo</span> tiene solo il soggetto di una foto. Funziona sul tuo dispositivo.</li>
+      <li><span class="path">＋ → Immagine IA</span> crea un'immagine con Image Playground di Apple. Con qualcosa di selezionato, <span class="ui">Immagine IA</span> nel menu a pressione parte da lì.</li>
+    </ul>
+    <p class="note">Immagine IA richiede iOS 18.1 o versioni successive con Apple Intelligence attiva: iPhone 15 Pro, iPhone 16 o modelli successivi, oppure un iPad con M1 o A17 Pro o successivi. Altrove il pulsante non compare.</p>
+  </section>
+
+  <section id="mindmaps">
+    <h2>Mappe mentali</h2>
+    <ol>
+      <li><span class="path">＋ → Mappa mentale</span>. Tocca due volte l'idea principale per scrivere.</li>
+      <li>Seleziona un nodo: il ＋ giallo ne aggiunge uno sotto, il ＋ verde uno accanto. Invio mentre scrivi aggiunge il successivo.</li>
+      <li>Trascina un nodo per spostarlo; i nodi sotto restano dove sono. Per spostare un ramo intero, prima selezionalo tutto. Lascialo su un altro nodo per agganciarlo lì, con tutto quello che ha sotto.</li>
+    </ol>
+    <ul>
+      <li><span class="ui">Aggiungi nota adesiva</span> aggancia una nota al nodo. Trascina una nota adesiva su un nodo per agganciarla; <span class="ui">Stacca dalla mappa</span> la toglie.</li>
+      <li>Se elimini un nodo con rami, l'app chiede: <span class="ui">Questo nodo</span> (i suoi rami salgono) o <span class="ui">Ramo intero</span>.</li>
+    </ul>
+  </section>
+
+  <section id="math">
+    <h2>Formule matematiche<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Matematica</span> apre l'editor delle formule.</li>
+      <li>Componila con i pulsanti (Recenti, Base, Greco, Simboli, Analisi, Modelli) o scrivi in LaTeX. <span class="ui">Avanti</span> e <span class="ui">Indietro</span> passano da una casella vuota all'altra.</li>
+      <li>Tocca <span class="ui">Aggiungi</span>. Resta nitida a qualsiasi dimensione.</li>
+    </ol>
+    <p>Per cambiarla: selezionala, poi <span class="ui">Modifica formula</span>. La sua scheda regola il colore.</p>
+  </section>
+
+  <section id="ruler">
+    <h2>Righello</h2>
+    <p class="intro">Inizia una linea sul bordo del righello e viene dritta.</p>
+    <ul>
+      <li>Attivalo con <span class="ui">Righello</span> nella scheda della penna o dell'evidenziatore.</li>
+      <li>La lunghezza compare in centimetri sopra gli strumenti.</li>
+      <li>Trascinane il centro per spostarlo. Due dita o il pomello di rotazione lo ruotano, attorno al punto rosso.</li>
+      <li>Si ferma sui gradi interi, con uno scatto a 0°, 45°, 90° e 135°.</li>
+      <li>Il lucchetto lo tiene fermo al suo posto sulla lavagna; così una linea può iniziare in qualsiasi punto lungo il righello.</li>
+    </ul>
+  </section>
+
+  <section id="autoscroll">
+    <h2>Auto-scroll</h2>
+    <p class="intro">Per appunti lunghi: la lavagna avanza mentre scrivi.</p>
+    <p>Aprilo con <span class="ui">Auto-scroll</span> nella scheda della penna o dell'evidenziatore. Una freccia blu sul pulsante indica che è attivo.</p>
+    <table class="keys">
+      <tr><th scope="row">Modalità</th><td><strong>Al bordo</strong>: avanza quando la scrittura si avvicina al bordo destro. <strong>A ogni tratto</strong>: avanza dopo ogni tratto, così scrivi sempre nello stesso punto.</td></tr>
+      <tr><th scope="row">Avvio, Attesa</th><td>Quanto presto avanza: Presto, Normale, Tardi (Al bordo), oppure Lunga, Normale, Breve (A ogni tratto).</td></tr>
+      <tr><th scope="row">Linea rossa</th><td>Dove finisce la tua scrittura dopo un avanzamento. Trascina il suo pomello per spostarla.</td></tr>
+      <tr><th scope="row">Pulsanti</th><td><strong>A capo</strong> salta all'inizio della riga successiva. <strong>Scorri</strong> mostra ◀ ▶ per avanzare a mano.</td></tr>
+    </table>
+    <p class="tip"><strong>Suggerimento:</strong> tieni premuto il pulsante <span class="ui">Penna</span> o <span class="ui">Evidenziatore</span> per attivare o disattivare l'auto-scroll. Annulla subito dopo un avanzamento riporta prima indietro la lavagna.</p>
+  </section>
+
+  <section id="pencil">
+    <h2>Apple Pencil</h2>
+    <table class="keys">
+      <tr><th scope="row">Disegna con il dito</th><td>iPad, in <a href="#settings">Impostazioni</a>. Disattivato: disegna solo la Pencil, il dito sposta la lavagna e la mano può appoggiarsi sullo schermo.</td></tr>
+      <tr><th scope="row">Pressione</th><td>Più spesso o più scuro, a seconda della punta. Apple Pencil (USB-C) non ha la pressione.</td></tr>
+      <tr><th scope="row">Doppio tocco, pressione laterale</th><td>Fa quello che hai scelto in <span class="path">Impostazioni → Apple Pencil</span> dell'iPad: gomma, ultimo strumento, colore o dimensione.</td></tr>
+      <tr><th scope="row">Passaggio sopra lo schermo</th><td>Un punto mostra dove disegnerà la penna, nel suo colore e nella sua dimensione; con la gomma, il suo cerchio.</td></tr>
+    </table>
+  </section>
+
+  <section id="layers">
+    <h2>Livelli</h2>
+    <p class="intro">I livelli tengono separate le cose, come uno schizzo sotto i tuoi appunti. Una lavagna gratuita ne ha uno; per averne di più serve Pro.</p>
+    <ul>
+      <li><span class="ui">Livelli</span> nella barra in alto. Quello evidenziato è <strong>attivo</strong>: le cose nuove vanno lì. Tocca un livello per renderlo attivo.</li>
+      <li><span class="ui">Nuovo</span> ne aggiunge uno. Trascina la sua maniglia per spostarlo su o giù. La piccola matita lo rinomina.</li>
+      <li>Ogni livello: <strong>blocca</strong>, <strong>nascondi</strong>, <strong>elimina</strong>. Tieni premuto il suo nome per selezionare tutto ciò che contiene.</li>
+      <li><span class="ui">Duplica livello</span> e <span class="ui">Unisci sotto</span>.</li>
+      <li>Con qualcosa di selezionato, <span class="ui">Sposta selezione in …</span> lo mette nel livello attivo.</li>
+    </ul>
+  </section>
+
+  <section id="export">
+    <h2>Esportare</h2>
+    <ul>
+      <li><span class="path">⋯ → Esporta immagine</span> (lavagne infinite) o <span class="path">⋯ → Esporta PDF</span> (lavagne con fogli), poi salva, stampa o invia.</li>
+      <li>I livelli nascosti restano fuori.</li>
+      <li><span class="path">⋯ → Svuota lavagna</span> toglie tutto. Annulla lo riporta.</li>
+    </ul>
+  </section>
+
+  <section id="home">
+    <h2>La schermata iniziale</h2>
+    <table class="keys">
+      <tr><th scope="row">Tieni premuta una lavagna, o il suo ⋯</th><td>Rinomina, il suo colore, Duplica, Sposta in cartella, Elimina.</td></tr>
+      <tr><th scope="row">Cartelle</th><td><span class="ui">Cartella ＋</span> nella riga in alto ne crea una. Tieni premuta una cartella per rinominarla, cambiarne il colore o eliminarla (le sue lavagne restano).</td></tr>
+      <tr><th scope="row">Cerca, Ordina</th><td>In alto. Ordina per Ultima modifica, Data di creazione o Nome.</td></tr>
+      <tr><th scope="row">🗑 Eliminate di recente</th><td>Le lavagne restano 30 giorni. <span class="ui">Ripristina</span>, oppure <span class="ui">Elimina ora</span> per sempre.</td></tr>
+    </table>
+    <p>In una lavagna, <span class="ui">⋯</span> mostra il suo nome (la matita lo rinomina), le date, la dimensione e le pagine.</p>
+  </section>
+
+  <section id="settings">
+    <h2>Impostazioni</h2>
+    <p class="intro">Su una lavagna, <span class="path">⋯ → ⚙</span>. Le impostazioni valgono per dispositivo; <span class="ui">Guida</span> in alto apre questa pagina.</p>
+    <h3>Tocco</h3>
+    <table class="keys">
+      <tr><th scope="row">Disegna con il dito</th><td>iPad: disattivato, disegna solo la Pencil.</td></tr>
+      <tr><th scope="row">Tocco con due dita per annullare</th><td>Attiva o disattiva il tocco con due dita per annullare.</td></tr>
+      <tr><th scope="row">Blocca rotazione</th><td>Due dita non ruotano la lavagna.</td></tr>
+      <tr><th scope="row">Rotazione libera</th><td>Ruota subito, senza fermarsi ai quarti di giro.</td></tr>
+      <tr><th scope="row">Tieni premuto per selezionare</th><td>Tenere premuto un elemento lo seleziona.</td></tr>
+    </table>
+    <h3>Mentre disegni</h3>
+    <table class="keys">
+      <tr><th scope="row">Allinea agli altri elementi</th><td>Linee guida rosse mentre sposti le cose.</td></tr>
+      <tr><th scope="row">Nascondi barre in orizzontale</th><td>iPhone in orizzontale: la barra in alto si nasconde mentre disegni; un pulsante la riporta.</td></tr>
+      <tr><th scope="row">Schermo sempre acceso, Suono del disegno, Feedback aptico</th><td>Ciascuno attivo o no. Feedback aptico: solo iPhone.</td></tr>
+    </table>
+  </section>
+
+  <section id="pro">
+    <h2>Doodlepad Pro</h2>
+    <p class="intro">Tocca la ⭐ nella schermata iniziale. Annuale o mensile; il piano annuale può iniziare con una settimana gratis.</p>
+    <table class="keys">
+      <tr><th scope="row">Lavagne illimitate</th><td>3 sono gratis. Le lavagne in Eliminate di recente non contano.</td></tr>
+      <tr><th scope="row">PDF</th><td>Lavagne da PDF e <span class="ui">+ PDF</span>.</td></tr>
+      <tr><th scope="row">Livelli</th><td>Più di uno su una lavagna.</td></tr>
+      <tr><th scope="row">Formule matematiche</th><td>L'editor delle formule.</td></tr>
+    </table>
+    <p>Tutto il resto è gratis, e senza Pro le tue lavagne e i tuoi livelli continuano a funzionare. Hai acquistato Pro una volta in un Doodlepad precedente? Resta tuo.</p>
+    <p class="tip"><strong>Nuovo dispositivo?</strong> ⭐ → <span class="ui">Ripristina acquisti</span>, con lo stesso Account Apple. Per disdire: <span class="ui">Gestisci abbonamento</span> lì, oppure i tuoi abbonamenti nell'app Impostazioni.</p>
+  </section>
+
+  <footer>Doodlepad per iPhone e iPad · <a href="./">Assistenza</a> · <a href="privacy-it.html">Informativa sulla privacy</a> · <a href="impressum.html">Impressum</a></footer>
+</main>
+<script>
+// The sidebar: the section being read lit (the one under the top fifth of
+// the screen), and on a phone its Contents bar opening and closing.
+(() => {
+  const sidebar = document.getElementById('sidebar');
+  const toggle = sidebar.querySelector('.sidebar-toggle');
+  const list = sidebar.querySelector('.side-toc');
+  const links = [...list.querySelectorAll('a[href^="#"]')];
+  const now = sidebar.querySelector('.sidebar-now');
+  const setOpen = (open) => {
+    sidebar.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    const lit = sidebar.querySelector('[aria-current="true"]');
+    if (open && lit) keepInView(lit, list);
+  };
+  toggle.addEventListener('click', () => setOpen(!sidebar.classList.contains('open')));
+  list.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setOpen(false)));
+
+  const byId = new Map(links.map((link) => [link.hash.slice(1), link]));
+  // The lit link stays in view in what scrolls the list (the sidebar on a
+  // wide screen, the folded-out list on a phone); set by hand, as
+  // scrollIntoView would move the page too.
+  const keepInView = (link, box) => {
+    const top = link.offsetTop - list.offsetTop * (box === list ? 1 : 0), bottom = top + link.offsetHeight;
+    if (top < box.scrollTop) box.scrollTop = top - 8;
+    else if (bottom > box.scrollTop + box.clientHeight) box.scrollTop = bottom - box.clientHeight + 8;
+  };
+  const light = (id) => links.forEach((link) => {
+    if (link === byId.get(id)) {
+      link.setAttribute('aria-current', 'true');
+      now.textContent = '· ' + link.textContent;
+      keepInView(link, sidebar);
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+  // At the top, over the first section's heading, the first is lit.
+  light(location.hash.slice(1) || links[0].hash.slice(1));
+  const observer = new IntersectionObserver((entries) => {
+    entries.filter((entry) => entry.isIntersecting).forEach((entry) => light(entry.target.id));
+  }, { rootMargin: '-20% 0px -75% 0px' });
+  const sections = [...document.querySelectorAll('main section[id]')];
+  sections.forEach((section) => observer.observe(section));
+
+  // Search: only the sections with every word typed stay, here and in the
+  // list; Escape clears it.
+  const search = sidebar.querySelector('.side-search');
+  const empty = document.querySelector('.search-empty');
+  const filter = () => {
+    const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let found = 0;
+    sections.forEach((section) => {
+      const text = section.textContent.toLowerCase();
+      const hit = words.every((word) => text.includes(word));
+      section.hidden = !hit;
+      byId.get(section.id)?.parentElement.toggleAttribute('hidden', !hit);
+      if (hit) found += 1;
+    });
+    empty.hidden = found > 0;
+    if (words.length) window.scrollTo(0, 0);
+  };
+  search.addEventListener('input', filter);
+  search.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') { search.value = ''; filter(); }
+  });
+})();
+</script>
+</body>
+</html>
