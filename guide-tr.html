@@ -37,6 +37,8 @@
     <li><a href="#images">Görseller</a></li>
     <li><a href="#mindmaps">Zihin haritaları</a></li>
     <li><a href="#math">Matematik formülleri</a></li>
+    <li><a href="#graphs">Grafikler</a></li>
+    <li><a href="#tables">Tablolar</a></li>
     <li><a href="#ruler">Cetvel</a></li>
     <li><a href="#autoscroll">Otomatik kaydırma</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>Eylem çubuğu</h3>
     <ul>
       <li><span class="ui">Bitti</span> <span class="ui">Çoklu seçim</span></li>
-      <li>Tek bir tür için: <span class="ui">Metni düzenle</span> <span class="ui">Formülü düzenle</span> <span class="ui">Arka planı kaldır</span> (görsel) <span class="ui">Yapışkan not ekle</span> (harita düğümü) <span class="ui">Haritadan ayır</span></li>
+      <li>Tek bir tür için: <span class="ui">Metni düzenle</span> <span class="ui">Formülü düzenle</span> <span class="ui">Grafiği düzenle</span> <span class="ui">Tabloyu düzenle</span> <span class="ui">Arka planı kaldır</span> (görsel) <span class="ui">Yapışkan not ekle</span> (harita düğümü) <span class="ui">Haritadan ayır</span></li>
       <li><span class="ui">Çizgi kalınlığını koru</span> <span class="ui">Yatay çevir</span> <span class="ui">Dikey çevir</span></li>
       <li><span class="ui">Öne getir</span> <span class="ui">Arkaya gönder</span> (öğenin katmanı içinde) <span class="ui">Sil</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Şekil</th><td><a href="#shapes">Şekiller</a> bölümüne bak.</td></tr>
       <tr><th scope="row">Yapışkan not</th><td>Üzerine yazılacak bir not.</td></tr>
       <tr><th scope="row">Zihin haritası</th><td><a href="#mindmaps">Zihin haritaları</a> bölümüne bak.</td></tr>
-      <tr><th scope="row">Görsel, Kamera</th><td>Arşivinden bir fotoğraf ya da yeni bir tane.</td></tr>
+      <tr><th scope="row">Görsel</th><td>Arşivinden bir fotoğraf ya da bir <a href="#images">çıkartma</a>.</td></tr>
+      <tr><th scope="row">Kamera</th><td>Yeni bir fotoğraf ya da <a href="#images">taranmış bir sayfa</a>.</td></tr>
       <tr><th scope="row">AI görseli</th><td><a href="#images">Görseller</a> bölümüne bak.</td></tr>
       <tr><th scope="row">Matematik<span class="pro">Pro</span></th><td><a href="#math">Matematik formülleri</a> bölümüne bak.</td></tr>
+      <tr><th scope="row">Grafik<span class="pro">Pro</span></th><td><a href="#graphs">Grafikler</a> bölümüne bak.</td></tr>
+      <tr><th scope="row">Tablo</th><td><a href="#tables">Tablolar</a> bölümüne bak.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Şekiller</h2>
-    <p class="intro"><span class="path">＋ → Şekil</span>: Çizgi, Ok, Dikdörtgen, Daire, Üçgen, Yıldız ve Balon.</p>
+    <p class="intro"><span class="path">＋ → Şekil</span>: Çizgi, Ok, Dikdörtgen, Daire, Üçgen, Elmas, Altıgen, Yıldız ve Balon.</p>
     <table class="keys">
       <tr><th scope="row">Renk</th><td><strong>Kenar</strong> ve <strong>Dolgu</strong>, her biri bir renk ya da Yok. Bağlantı düğmesi dolguyu kenarla aynı tutar; bir kaydırıcı ne kadar şeffaf olacağını ayarlar.</td></tr>
       <tr><th scope="row">Kalınlık</th><td>Kenarın kalınlığı.</td></tr>
       <tr><th scope="row">Köşeler</th><td>Dikdörtgenin ya da balonun köşelerini yuvarlar.</td></tr>
-      <tr><th scope="row">Kenarlar</th><td>12 kenara kadar çokgen.</td></tr>
+      <tr><th scope="row">Kenarlar</th><td>Üçgen, elmas ya da altıgen için 3'ten 12'ye kadar.</td></tr>
       <tr><th scope="row">Kollar</th><td>Yıldızın kolları.</td></tr>
       <tr><th scope="row">Uçlar</th><td>Ok uçları: Yok, Son, Baş ya da İkisi de.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Görseller</h2>
     <ul>
-      <li><span class="path">＋ → Görsel</span> ya da <span class="path">＋ → Kamera</span>. Sekmesi opaklığı ayarlar.</li>
+      <li><span class="path">＋ → Görsel → Fotoğraflar</span> ya da <span class="path">＋ → Kamera → Fotoğraf</span>. Sekmesi opaklığı ayarlar.</li>
+      <li><strong>Tara:</strong> <span class="path">＋ → Kamera → Tara</span> kâğıdı bulur, düzeltir ve ışığını dengeler. Her sayfa tahtaya görsel olarak gelir.</li>
+      <li><strong>Çıkartmalar:</strong> <span class="path">＋ → Görsel</span> içinde, Fotoğraflar'ın altında. 8'i ücretsiz; yıldızlı olanlar için Pro gerekir. Tahtada bir çıkartma, diğer görseller gibidir.</li>
       <li><span class="ui">Arka planı kaldır</span> fotoğrafta yalnızca ana nesneyi bırakır. Cihazında çalışır.</li>
       <li><span class="path">＋ → AI görseli</span> Apple'ın Image Playground'uyla bir görsel oluşturur. Bir şeyler seçiliyken basılı tutma menüsündeki <span class="ui">AI görseli</span> onlardan yola çıkar.</li>
     </ul>
@@ -305,6 +312,26 @@
       <li><span class="ui">Ekle</span>'ye dokun. Formül her boyutta net kalır.</li>
     </ol>
     <p>Değiştirmek için: seç, sonra <span class="ui">Formülü düzenle</span>. Sekmesi rengini ayarlar.</p>
+  </section>
+
+  <section id="graphs">
+    <h2>Grafikler<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Grafik</span> grafik düzenleyiciyi açar.</li>
+      <li>x'e bağlı bir fonksiyon yaz, örneğin x^2 ya da sin(x). <span class="ui">Fonksiyon ekle</span> bir tane daha ekler; en fazla üç tane olur, her biri kendi renginde.</li>
+      <li>x'in ve y'nin ne kadarının görüneceğini ve <span class="ui">Izgara</span> seçeneğini ayarla. Sonra <span class="ui">Ekle</span>'ye dokun.</li>
+    </ol>
+    <p>Değiştirmek için: seç, sonra <span class="ui">Grafiği düzenle</span>. İçinde x olan y = … fonksiyonlarını çizer; açılar radyandır.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tablolar</h2>
+    <ol>
+      <li><span class="path">＋ → Tablo</span> tablo düzenleyiciyi açar.</li>
+      <li><span class="ui">Satır</span> ve <span class="ui">Sütun</span> sayısını − ve + ile ayarla (en fazla 30 ve 8), hücrelere yaz. Klavyedeki Sonraki tuşu bir sonraki hücreye geçer; son hücreden sonra yeni satır ekler.</li>
+      <li><span class="ui">Başlık</span> ilk satırı seçtiğin renkte bir başlık yapar. Yanındaki düğme yazıyı ortalar. Sonra <span class="ui">Ekle</span>'ye dokun.</li>
+    </ol>
+    <p>Değiştirmek için: seç, sonra <span class="ui">Tabloyu düzenle</span>.</p>
   </section>
 
   <section id="ruler">
@@ -348,7 +375,7 @@
     <ul>
       <li>Üst çubukta <span class="ui">Katmanlar</span>. Vurgulanan katman <strong>etkindir</strong>: yeni şeyler oraya gider. Etkin yapmak için bir katmana dokun.</li>
       <li><span class="ui">Yeni</span> bir katman ekler. Yukarı ya da aşağı taşımak için tutamağını sürükle. Küçük kalem adını değiştirir.</li>
-      <li>Her katman: <strong>kilitle</strong>, <strong>gizle</strong>, <strong>sil</strong>. Üzerindeki her şeyi seçmek için adını basılı tut.</li>
+      <li>Her katman: <strong>kilitle</strong>, <strong>gizle</strong>, <strong>sil</strong>. Adını basılı tutunca bir menü açılır: <span class="ui">Tümünü seç</span> ya da yalnızca bir tür, örneğin <span class="ui">Çizgiler</span> veya <span class="ui">Metinler</span>.</li>
       <li><span class="ui">Katmanı çoğalt</span> ve <span class="ui">Alttakiyle birleştir</span>.</li>
       <li>Bir şey seçiliyken <span class="ui">Seçileni taşı: …</span> onu etkin katmana koyar.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Görsel olarak aktar</span> (sonsuz tahtalar) ya da <span class="path">⋯ → PDF olarak aktar</span> (sayfalı tahtalar), sonra kaydet, yazdır ya da gönder.</li>
       <li>Gizli katmanlar dışarıda kalır.</li>
-      <li><span class="path">⋯ → Tahtayı temizle</span> her şeyi kaldırır. Geri al ile geri gelir.</li>
+      <li><span class="path">⋯ → Tahtayı temizle</span> kilitli olanlar dışında her şeyi kaldırır. Geri al ile geri gelir.</li>
     </ul>
   </section>
 
@@ -369,6 +396,7 @@
       <tr><th scope="row">Bir tahtayı ya da ⋯ düğmesini basılı tut</th><td>Yeniden adlandır, rengi, Çoğalt, Klasöre taşı, Sil.</td></tr>
       <tr><th scope="row">Klasörler</th><td>Üst sıradaki <span class="ui">Klasör ＋</span> yeni bir klasör açar. Adını, rengini değiştirmek ya da silmek için bir klasörü basılı tut (tahtaları kalır).</td></tr>
       <tr><th scope="row">Arama, Sıralama</th><td>En üstte. Düzenleme, Tarih ya da Ad'a göre sırala.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Titreşim</span> açık ya da kapalı (yalnızca iPhone), <span class="ui">Kılavuz</span> ve <span class="ui">Gizlilik</span>.</td></tr>
       <tr><th scope="row">🗑 Son silinenler</th><td>Tahtalar 30 gün kalır. <span class="ui">Geri yükle</span> ya da kalıcı olarak <span class="ui">Şimdi sil</span>.</td></tr>
     </table>
     <p>Bir tahtadayken <span class="ui">⋯</span> adını (kalem adını değiştirir), tarihlerini, boyutunu ve sayfalarını gösterir.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Ayarlar</h2>
-    <p class="intro">Bir tahtada <span class="path">⋯ → ⚙</span>. Ayarlar her cihazda ayrıdır; üstteki <span class="ui">Kılavuz</span> bu sayfayı açar.</p>
+    <p class="intro">Bir tahtada <span class="path">⋯ → ⚙</span>. Ayarlar her cihazda ayrıdır. Titreşim ve bu kılavuz ana ekrandaki ⚙ içinde.</p>
     <h3>Dokunma</h3>
     <table class="keys">
       <tr><th scope="row">Parmakla çiz</th><td>iPad: kapalıyken yalnızca Pencil çizer.</td></tr>
       <tr><th scope="row">İki parmakla dokunarak geri al</th><td>İki parmakla dokunup geri almayı açar ya da kapatır.</td></tr>
       <tr><th scope="row">Döndürmeyi kilitle</th><td>İki parmak tahtayı döndürmez.</td></tr>
       <tr><th scope="row">Serbest döndürme</th><td>Hemen döner, çeyrek turlarda durmaz.</td></tr>
-      <tr><th scope="row">Tutarak seç</th><td>Bir öğeyi basılı tutmak onu seçer.</td></tr>
     </table>
-    <h3>Çizerken</h3>
+    <h3>Öğeler</h3>
     <table class="keys">
+      <tr><th scope="row">Tutarak seç</th><td>Bir öğeyi basılı tutmak onu seçer.</td></tr>
       <tr><th scope="row">Diğer öğelerle hizala</th><td>Bir şey taşırken kırmızı kılavuz çizgileri.</td></tr>
+    </table>
+    <h3>Ekran ve ses</h3>
+    <table class="keys">
       <tr><th scope="row">Yatayda çubukları gizle</th><td>iPhone yan tutulunca çizdikçe üst çubuk gizlenir; bir düğme onu geri getirir.</td></tr>
-      <tr><th scope="row">Ekranı açık tut, Çizim sesi, Titreşim</th><td>Her biri açık ya da kapalı. Titreşim: yalnızca iPhone.</td></tr>
+      <tr><th scope="row">Ekranı açık tut, Çizim sesi</th><td>Her biri açık ya da kapalı.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Sınırsız tahta</th><td>3 tanesi ücretsiz. Son silinenler sayılmaz.</td></tr>
       <tr><th scope="row">PDF'ler</th><td>PDF'ten tahtalar ve <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Katmanlar</th><td>Bir tahtada birden fazla katman.</td></tr>
-      <tr><th scope="row">Matematik formülleri</th><td>Formül düzenleyici.</td></tr>
+      <tr><th scope="row">Formüller ve grafikler</th><td>Formül düzenleyici ve grafik düzenleyici.</td></tr>
+      <tr><th scope="row">Çıkartmalar</th><td>8'i ücretsiz, Pro'da 36'sı da var.</td></tr>
     </table>
     <p>Geri kalan her şey ücretsiz; Pro olmadan da tahtaların ve katmanların çalışmaya devam eder. Pro'yu eski bir Doodlepad sürümünde satın aldıysan sende kalır.</p>
     <p class="tip"><strong>Yeni cihaz mı?</strong> Aynı Apple Hesabı ile ⭐ → <span class="ui">Satın alımları geri yükle</span>. İptal etmek için: oradaki <span class="ui">Aboneliği yönet</span> ya da Ayarlar uygulamasındaki aboneliklerin.</p>

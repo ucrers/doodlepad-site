@@ -37,6 +37,8 @@
     <li><a href="#images">Imágenes</a></li>
     <li><a href="#mindmaps">Mapas mentales</a></li>
     <li><a href="#math">Fórmulas matemáticas</a></li>
+    <li><a href="#graphs">Gráficas</a></li>
+    <li><a href="#tables">Tablas</a></li>
     <li><a href="#ruler">Regla</a></li>
     <li><a href="#autoscroll">Auto-scroll</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>La barra de acciones</h3>
     <ul>
       <li><span class="ui">OK</span> <span class="ui">Selección múltiple</span></li>
-      <li>Para un solo tipo: <span class="ui">Editar texto</span> <span class="ui">Editar fórmula</span> <span class="ui">Quitar fondo</span> (una imagen) <span class="ui">Añadir nota</span> (un nodo del mapa) <span class="ui">Separar del mapa</span></li>
+      <li>Para un solo tipo: <span class="ui">Editar texto</span> <span class="ui">Editar fórmula</span> <span class="ui">Editar gráfica</span> <span class="ui">Editar tabla</span> <span class="ui">Quitar fondo</span> (una imagen) <span class="ui">Añadir nota</span> (un nodo del mapa) <span class="ui">Separar del mapa</span></li>
       <li><span class="ui">Mantener grosor</span> <span class="ui">Voltear en horizontal</span> <span class="ui">Voltear en vertical</span></li>
       <li><span class="ui">Traer al frente</span> <span class="ui">Enviar al fondo</span> (dentro de la capa del elemento) <span class="ui">Eliminar</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Forma</th><td>Mira <a href="#shapes">Formas</a>.</td></tr>
       <tr><th scope="row">Nota</th><td>Una nota adhesiva para escribir.</td></tr>
       <tr><th scope="row">Mapa mental</th><td>Mira <a href="#mindmaps">Mapas mentales</a>.</td></tr>
-      <tr><th scope="row">Imagen, Cámara</th><td>Una foto de tu fototeca, o una nueva.</td></tr>
+      <tr><th scope="row">Imagen</th><td>Una foto de tu fototeca, o un <a href="#images">sticker</a>.</td></tr>
+      <tr><th scope="row">Cámara</th><td>Una foto nueva, o una <a href="#images">página escaneada</a>.</td></tr>
       <tr><th scope="row">Imagen IA</th><td>Mira <a href="#images">Imágenes</a>.</td></tr>
       <tr><th scope="row">Fórmula<span class="pro">Pro</span></th><td>Mira <a href="#math">Fórmulas matemáticas</a>.</td></tr>
+      <tr><th scope="row">Gráfica<span class="pro">Pro</span></th><td>Mira <a href="#graphs">Gráficas</a>.</td></tr>
+      <tr><th scope="row">Tabla</th><td>Mira <a href="#tables">Tablas</a>.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Formas</h2>
-    <p class="intro"><span class="path">＋ → Forma</span>: Línea, Flecha, Rectángulo, Círculo, Triángulo, Estrella y Globo.</p>
+    <p class="intro"><span class="path">＋ → Forma</span>: Línea, Flecha, Rectángulo, Círculo, Triángulo, Rombo, Hexágono, Estrella y Globo.</p>
     <table class="keys">
       <tr><th scope="row">Color</th><td><strong>Contorno</strong> y <strong>Relleno</strong>, cada uno un color o Ninguna. El botón de enlace mantiene el relleno igual al contorno; un control deslizante fija su transparencia.</td></tr>
       <tr><th scope="row">Grosor</th><td>El grosor del contorno.</td></tr>
       <tr><th scope="row">Esquinas</th><td>Redondea un rectángulo o un globo.</td></tr>
-      <tr><th scope="row">Lados</th><td>Un triángulo con hasta 12 lados.</td></tr>
+      <tr><th scope="row">Lados</th><td>De 3 a 12, para un triángulo, un rombo o un hexágono.</td></tr>
       <tr><th scope="row">Puntas</th><td>Las puntas de una estrella.</td></tr>
       <tr><th scope="row">Extremos</th><td>Puntas de flecha: Ninguna, Final, Inicio o Ambas.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Imágenes</h2>
     <ul>
-      <li><span class="path">＋ → Imagen</span> o <span class="path">＋ → Cámara</span>. Su pestaña fija la opacidad.</li>
+      <li><span class="path">＋ → Imagen → Fotos</span> o <span class="path">＋ → Cámara → Foto</span>. Su pestaña fija la opacidad.</li>
+      <li><strong>Escanear:</strong> <span class="path">＋ → Cámara → Escanear</span> encuentra una hoja de papel, la endereza y equilibra la luz. Cada página entra como imagen.</li>
+      <li><strong>Stickers:</strong> <span class="path">＋ → Imagen</span>, debajo de Fotos. 8 son gratis; los que tienen una estrella necesitan Pro. En el tablero, un sticker es una imagen como cualquier otra.</li>
       <li><span class="ui">Quitar fondo</span> deja solo el sujeto de una foto. Funciona en tu dispositivo.</li>
       <li><span class="path">＋ → Imagen IA</span> crea una imagen con Image Playground de Apple. Con cosas seleccionadas, <span class="ui">Imagen IA</span> en el menú al mantener parte de ellas.</li>
     </ul>
@@ -307,6 +314,26 @@
     <p>Para cambiarla: selecciónala y toca <span class="ui">Editar fórmula</span>. Su pestaña fija el color.</p>
   </section>
 
+  <section id="graphs">
+    <h2>Gráficas<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Gráfica</span> abre el editor de gráficas.</li>
+      <li>Escribe una función de x, como x^2 o sin(x). <span class="ui">Añadir función</span> añade otra, hasta tres, cada una de su color.</li>
+      <li>Ajusta cuánto se ve de x y de y, y la <span class="ui">Cuadrícula</span>. Luego toca <span class="ui">Añadir</span>.</li>
+    </ol>
+    <p>Para cambiarla: selecciónala y toca <span class="ui">Editar gráfica</span>. Dibuja funciones y = … con x, y los ángulos van en radianes.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tablas</h2>
+    <ol>
+      <li><span class="path">＋ → Tabla</span> abre el editor de tablas.</li>
+      <li>Ajusta <span class="ui">Filas</span> y <span class="ui">Columnas</span> con − y +, hasta 30 y 8, y escribe en las celdas. La tecla Siguiente del teclado pasa a la celda siguiente; después de la última, añade una fila.</li>
+      <li><span class="ui">Encabezado</span> convierte la primera fila en encabezado, del color que elijas. El botón de al lado centra el texto. Luego toca <span class="ui">Añadir</span>.</li>
+    </ol>
+    <p>Para cambiarla: selecciónala y toca <span class="ui">Editar tabla</span>.</p>
+  </section>
+
   <section id="ruler">
     <h2>Regla</h2>
     <p class="intro">Empieza una línea en el borde de la regla y saldrá recta.</p>
@@ -324,8 +351,8 @@
     <p class="intro">Para notas largas: el tablero avanza mientras escribes.</p>
     <p>Ábrelo con <span class="ui">Auto-scroll</span> en la pestaña de la pluma o del rotulador. Una flecha azul en el botón indica que está activado.</p>
     <table class="keys">
-      <tr><th scope="row">Modo</th><td><strong>Borde</strong>: avanza cuando tu letra se acerca al borde derecho. <strong>Trazo</strong>: avanza tras cada trazo, así escribes siempre en el mismo sitio.</td></tr>
-      <tr><th scope="row">Inicio, Espera</th><td>Cuándo avanza: Pronto, Normal, Tarde (Borde) o Larga, Normal, Corta (Trazo).</td></tr>
+      <tr><th scope="row">Modo</th><td><strong>En el borde</strong>: avanza cuando tu letra se acerca al borde derecho. <strong>Cada trazo</strong>: avanza tras cada trazo, así escribes siempre en el mismo sitio.</td></tr>
+      <tr><th scope="row">Inicio, Espera</th><td>Cuándo avanza: Pronto, Normal, Tarde (En el borde) o Larga, Normal, Corta (Cada trazo).</td></tr>
       <tr><th scope="row">Línea roja</th><td>Dónde queda tu letra después de avanzar. Arrastra su tirador para moverla.</td></tr>
       <tr><th scope="row">Botones</th><td><strong>Nueva línea</strong> salta al principio de la línea siguiente. <strong>Scroll</strong> muestra ◀ ▶ para avanzar a mano.</td></tr>
     </table>
@@ -348,7 +375,7 @@
     <ul>
       <li><span class="ui">Capas</span> en la barra superior. La resaltada es la <strong>activa</strong>: lo nuevo va ahí. Toca una capa para activarla.</li>
       <li><span class="ui">Nueva</span> añade una. Arrastra su tirador para subirla o bajarla. El lápiz pequeño le cambia el nombre.</li>
-      <li>Cada capa: <strong>bloquear</strong>, <strong>ocultar</strong>, <strong>eliminar</strong>. Mantén el dedo sobre su nombre para seleccionar todo lo que tiene.</li>
+      <li>Cada capa: <strong>bloquear</strong>, <strong>ocultar</strong>, <strong>eliminar</strong>. Mantén el dedo sobre su nombre para abrir un menú: <span class="ui">Elegir todo</span>, o solo un tipo, como <span class="ui">Trazos</span> o <span class="ui">Textos</span>.</li>
       <li><span class="ui">Duplicar capa</span> y <span class="ui">Combinar abajo</span>.</li>
       <li>Con algo seleccionado, <span class="ui">Mover la selección a …</span> lo pasa a la capa activa.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Exportar imagen</span> (tableros infinitos) o <span class="path">⋯ → Exportar PDF</span> (tableros con hojas); luego guarda, imprime o envía.</li>
       <li>Las capas ocultas no se incluyen.</li>
-      <li><span class="path">⋯ → Vaciar tablero</span> lo quita todo. Deshacer lo recupera.</li>
+      <li><span class="path">⋯ → Vaciar tablero</span> lo quita todo, menos lo bloqueado. Deshacer lo recupera.</li>
     </ul>
   </section>
 
@@ -369,6 +396,7 @@
       <tr><th scope="row">Mantener sobre un tablero, o su ⋯</th><td>Renombrar, su color, Duplicar, Mover a carpeta, Eliminar.</td></tr>
       <tr><th scope="row">Carpetas</th><td><span class="ui">Carpeta ＋</span> en la fila superior crea una. Mantén el dedo sobre una carpeta para renombrarla, cambiar su color o eliminarla (sus tableros se quedan).</td></tr>
       <tr><th scope="row">Buscar, Ordenar</th><td>Arriba. Ordena por Edición, Creación o Nombre.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Vibración</span> activada o no (solo en iPhone), la <span class="ui">Guía</span> y <span class="ui">Privacidad</span>.</td></tr>
       <tr><th scope="row">🗑 Eliminados recientemente</th><td>Los tableros se quedan 30 días. <span class="ui">Recuperar</span>, o <span class="ui">Eliminar ahora</span> para siempre.</td></tr>
     </table>
     <p>Dentro de un tablero, <span class="ui">⋯</span> muestra su nombre (el lápiz lo cambia), fechas, tamaño y páginas.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Ajustes</h2>
-    <p class="intro">En un tablero, <span class="path">⋯ → ⚙</span>. Los ajustes son de cada dispositivo; <span class="ui">Guía</span> arriba abre esta página.</p>
+    <p class="intro">En un tablero, <span class="path">⋯ → ⚙</span>. Los ajustes son de cada dispositivo. La vibración y esta guía están en el ⚙ de la pantalla de inicio.</p>
     <h3>Táctil</h3>
     <table class="keys">
       <tr><th scope="row">Dibujar con el dedo</th><td>iPad: desactivado, solo dibuja el Pencil.</td></tr>
       <tr><th scope="row">Deshacer con dos dedos</th><td>Activa o desactiva el toque con dos dedos para deshacer.</td></tr>
       <tr><th scope="row">Bloquear giro</th><td>Los dos dedos no giran el tablero.</td></tr>
       <tr><th scope="row">Giro libre</th><td>Gira desde el principio, sin detenerse en los cuartos de vuelta.</td></tr>
-      <tr><th scope="row">Mantener para seleccionar</th><td>Mantener el dedo sobre un elemento lo selecciona.</td></tr>
     </table>
-    <h3>Al dibujar</h3>
+    <h3>Elementos</h3>
     <table class="keys">
+      <tr><th scope="row">Mantener para seleccionar</th><td>Mantener el dedo sobre un elemento lo selecciona.</td></tr>
       <tr><th scope="row">Alinear con otros elementos</th><td>Guías rojas mientras mueves cosas.</td></tr>
+    </table>
+    <h3>Pantalla y sonido</h3>
+    <table class="keys">
       <tr><th scope="row">Ocultar barras en horizontal</th><td>iPhone en horizontal: la barra superior se oculta al dibujar; un botón la vuelve a mostrar.</td></tr>
-      <tr><th scope="row">No apagar pantalla, Sonido al dibujar, Vibración</th><td>Cada uno se activa o desactiva. Vibración: solo en iPhone.</td></tr>
+      <tr><th scope="row">No apagar pantalla, Sonido al dibujar</th><td>Cada uno se activa o desactiva.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Tableros ilimitados</th><td>3 son gratis. Eliminados recientemente no cuenta.</td></tr>
       <tr><th scope="row">PDF</th><td>Tableros de PDF y <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Capas</th><td>Más de una en un tablero.</td></tr>
-      <tr><th scope="row">Fórmulas matemáticas</th><td>El editor de fórmulas.</td></tr>
+      <tr><th scope="row">Fórmulas y gráficas</th><td>El editor de fórmulas y el de gráficas.</td></tr>
+      <tr><th scope="row">Stickers</th><td>8 son gratis, Pro tiene los 36.</td></tr>
     </table>
     <p>Todo lo demás es gratis, y sin Pro tus tableros y capas siguen funcionando. ¿Compraste Pro una vez en un Doodlepad anterior? Lo conservas.</p>
     <p class="tip"><strong>¿Dispositivo nuevo?</strong> ⭐ → <span class="ui">Restaurar compras</span>, con la misma cuenta de Apple. Para cancelar: <span class="ui">Gestionar suscripción</span> ahí mismo, o tus suscripciones en la app Ajustes.</p>

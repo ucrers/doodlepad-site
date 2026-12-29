@@ -37,6 +37,8 @@
     <li><a href="#images">Pictures</a></li>
     <li><a href="#mindmaps">Mind maps</a></li>
     <li><a href="#math">Math formulas</a></li>
+    <li><a href="#graphs">Graphs</a></li>
+    <li><a href="#tables">Tables</a></li>
     <li><a href="#ruler">Ruler</a></li>
     <li><a href="#autoscroll">Auto-scroll</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>The action bar</h3>
     <ul>
       <li><span class="ui">Done</span> <span class="ui">Multi-select</span></li>
-      <li>For one kind: <span class="ui">Edit text</span> <span class="ui">Edit formula</span> <span class="ui">Remove background</span> (a picture) <span class="ui">Add sticky note</span> (a map node) <span class="ui">Detach from map</span></li>
+      <li>For one kind: <span class="ui">Edit text</span> <span class="ui">Edit formula</span> <span class="ui">Edit graph</span> <span class="ui">Edit table</span> <span class="ui">Remove background</span> (a picture) <span class="ui">Add sticky note</span> (a map node) <span class="ui">Detach from map</span></li>
       <li><span class="ui">Keep line width</span> <span class="ui">Flip horizontally</span> <span class="ui">Flip vertically</span></li>
       <li><span class="ui">Bring to front</span> <span class="ui">Send to back</span> (inside the item's layer) <span class="ui">Delete</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Shape</th><td>See <a href="#shapes">Shapes</a>.</td></tr>
       <tr><th scope="row">Sticky</th><td>A note to write on.</td></tr>
       <tr><th scope="row">Mind map</th><td>See <a href="#mindmaps">Mind maps</a>.</td></tr>
-      <tr><th scope="row">Image, Camera</th><td>A photo from your library, or a new one.</td></tr>
+      <tr><th scope="row">Image</th><td>A photo from your library, or a <a href="#images">sticker</a>.</td></tr>
+      <tr><th scope="row">Camera</th><td>A new photo, or a <a href="#images">scan</a>.</td></tr>
       <tr><th scope="row">AI image</th><td>See <a href="#images">Pictures</a>.</td></tr>
       <tr><th scope="row">Math<span class="pro">Pro</span></th><td>See <a href="#math">Math formulas</a>.</td></tr>
+      <tr><th scope="row">Graph<span class="pro">Pro</span></th><td>See <a href="#graphs">Graphs</a>.</td></tr>
+      <tr><th scope="row">Table</th><td>See <a href="#tables">Tables</a>.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Shapes</h2>
-    <p class="intro"><span class="path">＋ → Shape</span>: Line, Arrow, Box, Circle, Triangle, Star and Bubble.</p>
+    <p class="intro"><span class="path">＋ → Shape</span>: Line, Arrow, Box, Circle, Triangle, Diamond, Hexagon, Star and Bubble.</p>
     <table class="keys">
       <tr><th scope="row">Color</th><td><strong>Outline</strong> and <strong>Fill</strong>, each a color or None. The link button keeps the fill like the outline; a slider sets how see-through it is.</td></tr>
       <tr><th scope="row">Width</th><td>The outline's width.</td></tr>
       <tr><th scope="row">Corners</th><td>Rounds a box or a bubble.</td></tr>
-      <tr><th scope="row">Sides</th><td>A triangle with up to 12 sides.</td></tr>
+      <tr><th scope="row">Sides</th><td>From 3 to 12, for a triangle, diamond or hexagon.</td></tr>
       <tr><th scope="row">Points</th><td>A star's points.</td></tr>
       <tr><th scope="row">Ends</th><td>Arrowheads: None, End, Start or Both.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Pictures</h2>
     <ul>
-      <li><span class="path">＋ → Image</span> or <span class="path">＋ → Camera</span>. Its tab sets the opacity.</li>
+      <li><span class="path">＋ → Image → Photos</span> or <span class="path">＋ → Camera → Photo</span>. Its tab sets the opacity.</li>
+      <li><strong>Scan:</strong> <span class="path">＋ → Camera → Scan</span> finds a sheet of paper, straightens it and evens its light. Each page comes in as a picture.</li>
+      <li><strong>Stickers:</strong> <span class="path">＋ → Image</span>, under Photos. 8 are free; those with a star need Pro. On the board, a sticker is a picture like any other.</li>
       <li><span class="ui">Remove background</span> keeps only a photo's subject. It runs on your device.</li>
       <li><span class="path">＋ → AI image</span> makes a picture with Apple's Image Playground. With things selected, <span class="ui">AI image</span> in the hold menu starts from them.</li>
     </ul>
@@ -305,6 +312,26 @@
       <li>Tap <span class="ui">Add</span>. It stays sharp at any size.</li>
     </ol>
     <p>To change it: select it, then <span class="ui">Edit formula</span>. Its tab sets the color.</p>
+  </section>
+
+  <section id="graphs">
+    <h2>Graphs<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Graph</span> opens the graph editor.</li>
+      <li>Type a function of x, such as x^2 or sin(x). <span class="ui">Add function</span> adds another, up to three, each in its own color.</li>
+      <li>Set how much of x and y shows, and the <span class="ui">Grid</span>. Then tap <span class="ui">Add</span>.</li>
+    </ol>
+    <p>To change it: select it, then <span class="ui">Edit graph</span>. It draws functions y = … with x in them, and angles are in radians.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tables</h2>
+    <ol>
+      <li><span class="path">＋ → Table</span> opens the table editor.</li>
+      <li>Set <span class="ui">Rows</span> and <span class="ui">Columns</span> with − and +, up to 30 and 8, and type into the cells. The keyboard's Next key goes to the next cell; after the last one it adds a row.</li>
+      <li><span class="ui">Header</span> makes the first row a header, in the color you pick. The button beside it centers the text. Then tap <span class="ui">Add</span>.</li>
+    </ol>
+    <p>To change it: select it, then <span class="ui">Edit table</span>.</p>
   </section>
 
   <section id="ruler">
@@ -348,7 +375,7 @@
     <ul>
       <li><span class="ui">Layers</span> in the top bar. The highlighted one is <strong>active</strong>: new things go there. Tap a layer to make it active.</li>
       <li><span class="ui">New</span> adds one. Drag its handle to move it up or down. The small pencil renames it.</li>
-      <li>Each layer: <strong>lock</strong>, <strong>hide</strong>, <strong>delete</strong>. Hold its name to select all on it.</li>
+      <li>Each layer: <strong>lock</strong>, <strong>hide</strong>, <strong>delete</strong>. Hold its name for a menu: <span class="ui">Select all</span>, or only one kind, such as <span class="ui">Strokes</span> or <span class="ui">Texts</span>.</li>
       <li><span class="ui">Duplicate layer</span> and <span class="ui">Merge down</span>.</li>
       <li>With something selected, <span class="ui">Move picked to …</span> puts it into the active layer.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Export image</span> (endless boards) or <span class="path">⋯ → Export PDF</span> (boards with sheets), then save, print or send.</li>
       <li>Hidden layers stay out.</li>
-      <li><span class="path">⋯ → Clear board</span> takes everything off. Undo brings it back.</li>
+      <li><span class="path">⋯ → Clear board</span> takes everything off but what's locked. Undo brings it back.</li>
     </ul>
   </section>
 
@@ -369,6 +396,7 @@
       <tr><th scope="row">Hold a board, or its ⋯</th><td>Rename, its color, Duplicate, Move to folder, Delete.</td></tr>
       <tr><th scope="row">Folders</th><td><span class="ui">Folder ＋</span> in the top row makes one. Hold a folder to rename, color or delete it (its boards stay).</td></tr>
       <tr><th scope="row">Search, Sort</th><td>At the top. Sort by Last edited, Date created or Name.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Haptics</span> on or off (iPhone only), the <span class="ui">Guide</span> and <span class="ui">Privacy</span>.</td></tr>
       <tr><th scope="row">🗑 Recently Deleted</th><td>Boards stay 30 days. <span class="ui">Restore</span>, or <span class="ui">Delete now</span> for good.</td></tr>
     </table>
     <p>In a board, <span class="ui">⋯</span> shows its name (the pencil renames it), dates, size and pages.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Settings</h2>
-    <p class="intro">On a board, <span class="path">⋯ → ⚙</span>. Settings are per device; <span class="ui">Guide</span> at the top opens this page.</p>
+    <p class="intro">On a board, <span class="path">⋯ → ⚙</span>. Settings are per device. Haptics and this guide are under the ⚙ on the home screen.</p>
     <h3>Touch</h3>
     <table class="keys">
       <tr><th scope="row">Draw with finger</th><td>iPad: off lets only the Pencil draw.</td></tr>
       <tr><th scope="row">Two-finger tap to undo</th><td>Turns the two-finger undo tap on or off.</td></tr>
       <tr><th scope="row">Lock rotation</th><td>Two fingers don't turn the board.</td></tr>
       <tr><th scope="row">Free rotation</th><td>Turns at once, no stop at quarter turns.</td></tr>
-      <tr><th scope="row">Hold to pick</th><td>Holding an item selects it.</td></tr>
     </table>
-    <h3>While drawing</h3>
+    <h3>Items</h3>
     <table class="keys">
+      <tr><th scope="row">Hold to pick</th><td>Holding an item selects it.</td></tr>
       <tr><th scope="row">Line up with other items</th><td>Red guide lines while moving things.</td></tr>
+    </table>
+    <h3>Screen &amp; Sound</h3>
+    <table class="keys">
       <tr><th scope="row">Hide bars sideways</th><td>iPhone held sideways: the top bar hides as you draw; a button brings it back.</td></tr>
-      <tr><th scope="row">Keep screen on, Drawing sound, Haptics</th><td>Each on or off. Haptics: iPhone only.</td></tr>
+      <tr><th scope="row">Keep screen on, Drawing sound</th><td>Each on or off.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Unlimited boards</th><td>3 are free. Recently Deleted doesn't count.</td></tr>
       <tr><th scope="row">PDFs</th><td>Boards from PDFs, and <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Layers</th><td>More than one on a board.</td></tr>
-      <tr><th scope="row">Math formulas</th><td>The formula editor.</td></tr>
+      <tr><th scope="row">Formulas and graphs</th><td>The formula editor and the graph editor.</td></tr>
+      <tr><th scope="row">Stickers</th><td>8 are free, Pro has all 36.</td></tr>
     </table>
     <p>Everything else is free, and without Pro your boards and layers keep working. Bought Pro once in an earlier Doodlepad? You keep it.</p>
     <p class="tip"><strong>New device?</strong> ⭐ → <span class="ui">Restore purchases</span>, with the same Apple Account. To cancel: <span class="ui">Manage subscription</span> there, or your subscriptions in the Settings app.</p>

@@ -37,6 +37,8 @@
     <li><a href="#images">Bilder</a></li>
     <li><a href="#mindmaps">Mindmaps</a></li>
     <li><a href="#math">Mathe-Formeln</a></li>
+    <li><a href="#graphs">Graphen</a></li>
+    <li><a href="#tables">Tabellen</a></li>
     <li><a href="#ruler">Lineal</a></li>
     <li><a href="#autoscroll">Auto-Scroll</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>Die Aktionsleiste</h3>
     <ul>
       <li><span class="ui">Fertig</span> <span class="ui">Mehrfachauswahl</span></li>
-      <li>Für eine Art: <span class="ui">Text bearbeiten</span> <span class="ui">Formel bearbeiten</span> <span class="ui">Hintergrund entfernen</span> (ein Bild) <span class="ui">Haftnotiz hinzufügen</span> (ein Knoten) <span class="ui">Von der Mindmap lösen</span></li>
+      <li>Für eine Art: <span class="ui">Text bearbeiten</span> <span class="ui">Formel bearbeiten</span> <span class="ui">Graph bearbeiten</span> <span class="ui">Tabelle bearbeiten</span> <span class="ui">Hintergrund entfernen</span> (ein Bild) <span class="ui">Haftnotiz hinzufügen</span> (ein Knoten) <span class="ui">Von der Mindmap lösen</span></li>
       <li><span class="ui">Linienbreite beibehalten</span> <span class="ui">Horizontal spiegeln</span> <span class="ui">Vertikal spiegeln</span></li>
       <li><span class="ui">Nach vorne</span> <span class="ui">Nach hinten</span> (innerhalb der Ebene des Objekts) <span class="ui">Löschen</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Form</th><td>Siehe <a href="#shapes">Formen</a>.</td></tr>
       <tr><th scope="row">Haftnotiz</th><td>Eine Notiz zum Beschreiben.</td></tr>
       <tr><th scope="row">Mindmap</th><td>Siehe <a href="#mindmaps">Mindmaps</a>.</td></tr>
-      <tr><th scope="row">Bild, Kamera</th><td>Ein Foto aus deiner Mediathek oder ein neues.</td></tr>
+      <tr><th scope="row">Bild</th><td>Ein Foto aus deiner Mediathek oder ein <a href="#images">Sticker</a>.</td></tr>
+      <tr><th scope="row">Kamera</th><td>Ein neues Foto oder ein <a href="#images">Scan</a>.</td></tr>
       <tr><th scope="row">KI-Bild</th><td>Siehe <a href="#images">Bilder</a>.</td></tr>
       <tr><th scope="row">Mathe<span class="pro">Pro</span></th><td>Siehe <a href="#math">Mathe-Formeln</a>.</td></tr>
+      <tr><th scope="row">Graph<span class="pro">Pro</span></th><td>Siehe <a href="#graphs">Graphen</a>.</td></tr>
+      <tr><th scope="row">Tabelle</th><td>Siehe <a href="#tables">Tabellen</a>.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Formen</h2>
-    <p class="intro"><span class="path">＋ → Form</span>: Linie, Pfeil, Rechteck, Kreis, Dreieck, Stern und Sprechblase.</p>
+    <p class="intro"><span class="path">＋ → Form</span>: Linie, Pfeil, Rechteck, Kreis, Dreieck, Raute, Sechseck, Stern und Sprechblase.</p>
     <table class="keys">
       <tr><th scope="row">Farbe</th><td><strong>Umriss</strong> und <strong>Füllung</strong>, jeweils eine Farbe oder Keine. Die Verbindungstaste hält die Füllung wie den Umriss; ein Schieberegler stellt ein, wie durchscheinend sie ist.</td></tr>
       <tr><th scope="row">Breite</th><td>Die Breite des Umrisses.</td></tr>
       <tr><th scope="row">Ecken</th><td>Rundet ein Rechteck oder eine Sprechblase ab.</td></tr>
-      <tr><th scope="row">Seiten</th><td>Ein Dreieck mit bis zu 12 Seiten.</td></tr>
+      <tr><th scope="row">Seiten</th><td>Von 3 bis 12, für Dreieck, Raute und Sechseck.</td></tr>
       <tr><th scope="row">Zacken</th><td>Die Zacken eines Sterns.</td></tr>
       <tr><th scope="row">Enden</th><td>Pfeilspitzen: Keine, Ende, Anfang oder Beide.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Bilder</h2>
     <ul>
-      <li><span class="path">＋ → Bild</span> oder <span class="path">＋ → Kamera</span>. Sein Tab stellt die Deckkraft ein.</li>
+      <li><span class="path">＋ → Bild → Fotos</span> oder <span class="path">＋ → Kamera → Foto</span>. Sein Tab stellt die Deckkraft ein.</li>
+      <li><strong>Scannen:</strong> <span class="path">＋ → Kamera → Scannen</span> findet ein Blatt Papier, richtet es gerade und gleicht das Licht aus. Jede Seite kommt als Bild aufs Board.</li>
+      <li><strong>Sticker:</strong> <span class="path">＋ → Bild</span>, unter Fotos. 8 sind kostenlos; die mit einem Stern brauchen Pro. Auf dem Board ist ein Sticker ein Bild wie jedes andere.</li>
       <li><span class="ui">Hintergrund entfernen</span> behält nur das Motiv eines Fotos. Das läuft auf deinem Gerät.</li>
       <li><span class="path">＋ → KI-Bild</span> macht ein Bild mit Apples Image Playground. Ist etwas ausgewählt, startet <span class="ui">KI-Bild</span> im Haltemenü damit.</li>
     </ul>
@@ -307,6 +314,26 @@
     <p>Zum Ändern: auswählen, dann <span class="ui">Formel bearbeiten</span>. Ihr Tab stellt die Farbe ein.</p>
   </section>
 
+  <section id="graphs">
+    <h2>Graphen<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Graph</span> öffnet den Grapheneditor.</li>
+      <li>Gib eine Funktion von x ein, zum Beispiel x^2 oder sin(x). <span class="ui">Funktion hinzufügen</span> ergänzt eine weitere, bis zu drei, jede in ihrer eigenen Farbe.</li>
+      <li>Stell ein, wie viel von x und y zu sehen ist, und das <span class="ui">Gitter</span>. Tippe dann auf <span class="ui">Hinzufügen</span>.</li>
+    </ol>
+    <p>Zum Ändern: auswählen, dann <span class="ui">Graph bearbeiten</span>. Gezeichnet werden Funktionen y = … mit x darin, Winkel im Bogenmaß.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tabellen</h2>
+    <ol>
+      <li><span class="path">＋ → Tabelle</span> öffnet den Tabelleneditor.</li>
+      <li>Stell <span class="ui">Zeilen</span> und <span class="ui">Spalten</span> mit − und + ein, bis zu 30 und 8, und schreib in die Zellen. Die Weiter-Taste der Tastatur springt in die nächste Zelle; nach der letzten fügt sie eine Zeile hinzu.</li>
+      <li><span class="ui">Kopfzeile</span> macht die erste Zeile zur Kopfzeile, in der Farbe, die du wählst. Die Taste daneben zentriert den Text. Tippe dann auf <span class="ui">Hinzufügen</span>.</li>
+    </ol>
+    <p>Zum Ändern: auswählen, dann <span class="ui">Tabelle bearbeiten</span>.</p>
+  </section>
+
   <section id="ruler">
     <h2>Lineal</h2>
     <p class="intro">Beginne eine Linie an der Kante des Lineals, und sie wird gerade.</p>
@@ -324,8 +351,8 @@
     <p class="intro">Für lange Notizen: Das Board läuft weiter, während du schreibst.</p>
     <p>Öffne es mit <span class="ui">Auto-Scroll</span> im Tab des Stifts oder Markers. Ein blauer Pfeil auf der Taste zeigt, dass es an ist.</p>
     <table class="keys">
-      <tr><th scope="row">Modus</th><td><strong>Am Rand</strong>: läuft weiter, wenn deine Schrift dem rechten Rand nahe kommt. <strong>Nach jedem Strich</strong>: läuft nach jedem Strich weiter, so schreibst du an einer Stelle.</td></tr>
-      <tr><th scope="row">Start, Warten</th><td>Wie früh es weiterläuft: Früh, Normal, Spät (Am Rand) oder Lang, Normal, Kurz (Nach jedem Strich).</td></tr>
+      <tr><th scope="row">Modus</th><td><strong>Am Rand</strong>: läuft weiter, wenn deine Schrift dem rechten Rand nahe kommt. <strong>Pro Strich</strong>: läuft nach jedem Strich weiter, so schreibst du an einer Stelle.</td></tr>
+      <tr><th scope="row">Start, Warten</th><td>Wie früh es weiterläuft: Früh, Normal, Spät (Am Rand) oder Lang, Normal, Kurz (Pro Strich).</td></tr>
       <tr><th scope="row">Rote Linie</th><td>Wo deine Schrift nach dem Weiterlaufen steht. Zieh an ihrem Knopf, um sie zu verschieben.</td></tr>
       <tr><th scope="row">Tasten</th><td><strong>Neue Zeile</strong> springt an den Anfang der nächsten Zeile. <strong>Scrollen</strong> zeigt ◀ ▶, um das Board von Hand zu bewegen.</td></tr>
     </table>
@@ -348,7 +375,7 @@
     <ul>
       <li><span class="ui">Ebenen</span> in der oberen Leiste. Die hervorgehobene ist <strong>aktiv</strong>: Neues kommt dorthin. Tippe auf eine Ebene, um sie zur aktiven zu machen.</li>
       <li><span class="ui">Neu</span> fügt eine hinzu. Zieh an ihrem Griff, um sie nach oben oder unten zu verschieben. Der kleine Stift benennt sie um.</li>
-      <li>Jede Ebene: <strong>sperren</strong>, <strong>ausblenden</strong>, <strong>löschen</strong>. Halte ihren Namen gedrückt, um alles darauf auszuwählen.</li>
+      <li>Jede Ebene: <strong>sperren</strong>, <strong>ausblenden</strong>, <strong>löschen</strong>. Halte ihren Namen gedrückt für ein Menü: <span class="ui">Alles wählen</span> oder nur eine Art, zum Beispiel <span class="ui">Striche</span> oder <span class="ui">Texte</span>.</li>
       <li><span class="ui">Ebene duplizieren</span> und <span class="ui">Nach unten zusammenführen</span>.</li>
       <li>Ist etwas ausgewählt, legt <span class="ui">Auswahl nach … verschieben</span> es auf die aktive Ebene.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Bild exportieren</span> (Endlos-Boards) oder <span class="path">⋯ → PDF exportieren</span> (Boards mit Seiten), dann sichern, drucken oder senden.</li>
       <li>Ausgeblendete Ebenen bleiben draußen.</li>
-      <li><span class="path">⋯ → Board leeren</span> nimmt alles vom Board. Widerrufen holt es zurück.</li>
+      <li><span class="path">⋯ → Board leeren</span> nimmt alles vom Board, außer was gesperrt ist. Widerrufen holt es zurück.</li>
     </ul>
   </section>
 
@@ -369,6 +396,7 @@
       <tr><th scope="row">Board halten oder sein ⋯</th><td>Umbenennen, seine Farbe, Duplizieren, In Ordner legen, Löschen.</td></tr>
       <tr><th scope="row">Ordner</th><td><span class="ui">Ordner ＋</span> in der oberen Zeile legt einen an. Halte einen Ordner gedrückt, um ihn umzubenennen, einzufärben oder zu löschen (seine Boards bleiben).</td></tr>
       <tr><th scope="row">Suchen, Sortieren</th><td>Oben. Sortieren nach Bearbeitet, Erstellt oder Name.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Haptik</span> an oder aus (nur iPhone), <span class="ui">Anleitung</span> und <span class="ui">Datenschutz</span>.</td></tr>
       <tr><th scope="row">🗑 Zuletzt gelöscht</th><td>Boards bleiben 30 Tage. <span class="ui">Wiederherstellen</span> oder <span class="ui">Jetzt löschen</span> für immer.</td></tr>
     </table>
     <p>In einem Board zeigt <span class="ui">⋯</span> seinen Namen (der Stift benennt es um), Daten, Größe und Seiten.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Einstellungen</h2>
-    <p class="intro">Auf einem Board <span class="path">⋯ → ⚙</span>. Die Einstellungen gelten pro Gerät; <span class="ui">Anleitung</span> ganz oben öffnet diese Seite.</p>
+    <p class="intro">Auf einem Board <span class="path">⋯ → ⚙</span>. Die Einstellungen gelten pro Gerät. Haptik und diese Anleitung findest du unter ⚙ auf dem Startbildschirm.</p>
     <h3>Berührung</h3>
     <table class="keys">
       <tr><th scope="row">Mit dem Finger zeichnen</th><td>iPad: Aus lässt nur den Pencil zeichnen.</td></tr>
       <tr><th scope="row">Mit zwei Fingern widerrufen</th><td>Schaltet das Widerrufen per Zwei-Finger-Tippen ein oder aus.</td></tr>
       <tr><th scope="row">Drehung sperren</th><td>Zwei Finger drehen das Board nicht.</td></tr>
       <tr><th scope="row">Freies Drehen</th><td>Dreht sofort, ohne Halt bei Vierteldrehungen.</td></tr>
-      <tr><th scope="row">Halten zum Auswählen</th><td>Ein gedrückt gehaltenes Objekt wird ausgewählt.</td></tr>
     </table>
-    <h3>Beim Zeichnen</h3>
+    <h3>Objekte</h3>
     <table class="keys">
+      <tr><th scope="row">Halten zum Auswählen</th><td>Ein gedrückt gehaltenes Objekt wird ausgewählt.</td></tr>
       <tr><th scope="row">An anderen Objekten ausrichten</th><td>Rote Hilfslinien beim Verschieben.</td></tr>
+    </table>
+    <h3>Bildschirm &amp; Ton</h3>
+    <table class="keys">
       <tr><th scope="row">Leisten im Querformat ausblenden</th><td>Quer gehaltenes iPhone: Die obere Leiste verschwindet beim Zeichnen; eine Taste holt sie zurück.</td></tr>
-      <tr><th scope="row">Bildschirm anlassen, Zeichengeräusch, Haptik</th><td>Jeweils an oder aus. Haptik: nur iPhone.</td></tr>
+      <tr><th scope="row">Bildschirm anlassen, Zeichengeräusch</th><td>Jeweils an oder aus.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Unbegrenzt viele Boards</th><td>3 sind kostenlos. Zuletzt gelöschte zählen nicht.</td></tr>
       <tr><th scope="row">PDFs</th><td>Boards aus PDFs und <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Ebenen</th><td>Mehr als eine auf einem Board.</td></tr>
-      <tr><th scope="row">Mathe-Formeln</th><td>Der Formeleditor.</td></tr>
+      <tr><th scope="row">Formeln und Graphen</th><td>Der Formeleditor und der Grapheneditor.</td></tr>
+      <tr><th scope="row">Sticker</th><td>8 sind kostenlos, Pro hat alle 36.</td></tr>
     </table>
     <p>Alles andere ist kostenlos, und ohne Pro funktionieren deine Boards und Ebenen weiter. Pro einmal in einer früheren Doodlepad-Version gekauft? Du behältst es.</p>
     <p class="tip"><strong>Neues Gerät?</strong> ⭐ → <span class="ui">Käufe wiederherstellen</span>, mit demselben Apple Account. Kündigen: <span class="ui">Abo verwalten</span> dort oder deine Abos in der App Einstellungen.</p>

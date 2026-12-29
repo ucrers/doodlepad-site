@@ -37,6 +37,8 @@
     <li><a href="#images">Images</a></li>
     <li><a href="#mindmaps">Cartes mentales</a></li>
     <li><a href="#math">Formules mathématiques</a></li>
+    <li><a href="#graphs">Graphiques</a></li>
+    <li><a href="#tables">Tableaux avec cellules</a></li>
     <li><a href="#ruler">Règle</a></li>
     <li><a href="#autoscroll">Auto-scroll</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>La barre d'actions</h3>
     <ul>
       <li><span class="ui">OK</span> <span class="ui">Sélection multiple</span></li>
-      <li>Pour un seul type&nbsp;: <span class="ui">Modifier le texte</span> <span class="ui">Modifier la formule</span> <span class="ui">Supprimer l'arrière-plan</span> (une image) <span class="ui">Ajouter une note</span> (un nœud de carte) <span class="ui">Détacher de la carte</span></li>
+      <li>Pour un seul type&nbsp;: <span class="ui">Modifier le texte</span> <span class="ui">Modifier la formule</span> <span class="ui">Modifier le graphique</span> <span class="ui">Modifier les cellules</span> <span class="ui">Supprimer l'arrière-plan</span> (une image) <span class="ui">Ajouter une note</span> (un nœud de carte) <span class="ui">Détacher de la carte</span></li>
       <li><span class="ui">Garder l'épaisseur</span> <span class="ui">Retourner horizontalement</span> <span class="ui">Retourner verticalement</span></li>
       <li><span class="ui">Mettre au premier plan</span> <span class="ui">Mettre à l'arrière-plan</span> (dans le calque de l'élément) <span class="ui">Supprimer</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Forme</th><td>Voir <a href="#shapes">Formes</a>.</td></tr>
       <tr><th scope="row">Note</th><td>Une note sur laquelle écrire.</td></tr>
       <tr><th scope="row">Carte mentale</th><td>Voir <a href="#mindmaps">Cartes mentales</a>.</td></tr>
-      <tr><th scope="row">Image, Caméra</th><td>Une photo de ta photothèque, ou une nouvelle.</td></tr>
+      <tr><th scope="row">Image</th><td>Une photo de ta photothèque, ou un <a href="#images">autocollant</a>.</td></tr>
+      <tr><th scope="row">Caméra</th><td>Une nouvelle photo, ou une <a href="#images">page scannée</a>.</td></tr>
       <tr><th scope="row">Image IA</th><td>Voir <a href="#images">Images</a>.</td></tr>
       <tr><th scope="row">Formule<span class="pro">Pro</span></th><td>Voir <a href="#math">Formules mathématiques</a>.</td></tr>
+      <tr><th scope="row">Graphique<span class="pro">Pro</span></th><td>Voir <a href="#graphs">Graphiques</a>.</td></tr>
+      <tr><th scope="row">Tableau</th><td>Voir <a href="#tables">Tableaux avec cellules</a>.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Formes</h2>
-    <p class="intro"><span class="path">＋ → Forme</span>&nbsp;: Ligne, Flèche, Rectangle, Cercle, Triangle, Étoile et Bulle.</p>
+    <p class="intro"><span class="path">＋ → Forme</span>&nbsp;: Ligne, Flèche, Rectangle, Cercle, Triangle, Losange, Hexagone, Étoile et Bulle.</p>
     <table class="keys">
       <tr><th scope="row">Couleur</th><td><strong>Contour</strong> et <strong>Fond</strong>, chacun une couleur ou Aucune. Le bouton lien garde le fond assorti au contour&nbsp;; un curseur règle sa transparence.</td></tr>
       <tr><th scope="row">Épaisseur</th><td>L'épaisseur du contour.</td></tr>
       <tr><th scope="row">Coins</th><td>Arrondit un rectangle ou une bulle.</td></tr>
-      <tr><th scope="row">Côtés</th><td>Un triangle avec jusqu'à 12 côtés.</td></tr>
+      <tr><th scope="row">Côtés</th><td>De 3 à 12, pour un triangle, un losange ou un hexagone.</td></tr>
       <tr><th scope="row">Branches</th><td>Les branches d'une étoile.</td></tr>
       <tr><th scope="row">Extrémités</th><td>Pointes de flèche&nbsp;: Aucune, Fin, Début ou Les deux.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Images</h2>
     <ul>
-      <li><span class="path">＋ → Image</span> ou <span class="path">＋ → Caméra</span>. Son onglet règle l'opacité.</li>
+      <li><span class="path">＋ → Image → Photos</span> ou <span class="path">＋ → Caméra → Photo</span>. Son onglet règle l'opacité.</li>
+      <li><strong>Scanner&nbsp;:</strong> <span class="path">＋ → Caméra → Scanner</span> trouve une feuille de papier, la redresse et équilibre la lumière. Chaque page arrive sous forme d'image.</li>
+      <li><strong>Autocollants&nbsp;:</strong> <span class="path">＋ → Image</span>, sous Photos. 8 sont gratuits&nbsp;; ceux qui ont une étoile demandent Pro. Sur le tableau, un autocollant est une image comme une autre.</li>
       <li><span class="ui">Supprimer l'arrière-plan</span> ne garde que le sujet d'une photo. Ça se fait sur ton appareil.</li>
       <li><span class="path">＋ → Image IA</span> crée une image avec Image Playground d'Apple. Avec des éléments sélectionnés, <span class="ui">Image IA</span> dans le menu de l'appui long part de ces éléments.</li>
     </ul>
@@ -305,6 +312,26 @@
       <li>Touche <span class="ui">Ajouter</span>. Elle reste nette à toutes les tailles.</li>
     </ol>
     <p>Pour la changer&nbsp;: sélectionne-la, puis <span class="ui">Modifier la formule</span>. Son onglet règle la couleur.</p>
+  </section>
+
+  <section id="graphs">
+    <h2>Graphiques<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Graphique</span> ouvre l'éditeur de graphiques.</li>
+      <li>Écris une fonction de x, comme x^2 ou sin(x). <span class="ui">Ajouter une fonction</span> en ajoute une autre, jusqu'à trois, chacune de sa couleur.</li>
+      <li>Règle ce qu'on voit de x et de y, et la <span class="ui">Grille</span>. Puis touche <span class="ui">Ajouter</span>.</li>
+    </ol>
+    <p>Pour le changer&nbsp;: sélectionne-le, puis <span class="ui">Modifier le graphique</span>. Il trace des fonctions y = … avec x, et les angles sont en radians.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tableaux avec cellules</h2>
+    <ol>
+      <li><span class="path">＋ → Tableau</span> ouvre l'éditeur de cellules.</li>
+      <li>Règle <span class="ui">Lignes</span> et <span class="ui">Colonnes</span> avec − et +, jusqu'à 30 et 8, et écris dans les cellules. La touche Suivant du clavier passe à la cellule suivante&nbsp;; après la dernière, elle ajoute une ligne.</li>
+      <li><span class="ui">En-tête</span> fait de la première ligne un en-tête, de la couleur que tu choisis. Le bouton à côté centre le texte. Puis touche <span class="ui">Ajouter</span>.</li>
+    </ol>
+    <p>Pour le changer&nbsp;: sélectionne-le, puis <span class="ui">Modifier les cellules</span>.</p>
   </section>
 
   <section id="ruler">
@@ -348,7 +375,7 @@
     <ul>
       <li><span class="ui">Calques</span> dans la barre du haut. Celui en surbrillance est <strong>actif</strong>&nbsp;: les nouveaux éléments y vont. Touche un calque pour le rendre actif.</li>
       <li><span class="ui">Créer</span> en ajoute un. Fais glisser sa poignée pour le monter ou le descendre. Le petit crayon le renomme.</li>
-      <li>Chaque calque&nbsp;: <strong>verrouiller</strong>, <strong>masquer</strong>, <strong>supprimer</strong>. Garde le doigt sur son nom pour tout sélectionner dedans.</li>
+      <li>Chaque calque&nbsp;: <strong>verrouiller</strong>, <strong>masquer</strong>, <strong>supprimer</strong>. Garde le doigt sur son nom pour ouvrir un menu&nbsp;: <span class="ui">Tout choisir</span>, ou un seul type, comme <span class="ui">Traits</span> ou <span class="ui">Textes</span>.</li>
       <li><span class="ui">Dupliquer le calque</span> et <span class="ui">Fusionner vers le bas</span>.</li>
       <li>Avec une sélection, <span class="ui">Déplacer la sélection vers …</span> la met dans le calque actif.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Exporter une image</span> (tableaux infinis) ou <span class="path">⋯ → Exporter en PDF</span> (tableaux à pages), puis enregistre, imprime ou envoie.</li>
       <li>Les calques masqués ne sont pas exportés.</li>
-      <li><span class="path">⋯ → Vider le tableau</span> enlève tout. Annuler remet tout en place.</li>
+      <li><span class="path">⋯ → Vider le tableau</span> enlève tout, sauf ce qui est verrouillé. Annuler remet tout en place.</li>
     </ul>
   </section>
 
@@ -369,6 +396,7 @@
       <tr><th scope="row">Appui long sur un tableau, ou son ⋯</th><td>Renommer, sa couleur, Dupliquer, Déplacer, Supprimer.</td></tr>
       <tr><th scope="row">Dossiers</th><td><span class="ui">Dossier ＋</span> dans la rangée du haut en crée un. Garde le doigt sur un dossier pour le renommer, changer sa couleur ou le supprimer (ses tableaux restent).</td></tr>
       <tr><th scope="row">Recherche, Tri</th><td>En haut. Trier par Modification, Création ou Nom.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Vibrations</span> activées ou non (iPhone seulement), le <span class="ui">Guide</span> et <span class="ui">Confidentialité</span>.</td></tr>
       <tr><th scope="row">🗑 Supprimés récemment</th><td>Les tableaux y restent 30 jours. <span class="ui">Récupérer</span>, ou <span class="ui">Supprimer</span> pour de bon.</td></tr>
     </table>
     <p>Dans un tableau, <span class="ui">⋯</span> montre son nom (le crayon le renomme), ses dates, sa taille et ses pages.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Réglages</h2>
-    <p class="intro">Sur un tableau, <span class="path">⋯ → ⚙</span>. Les réglages sont propres à chaque appareil&nbsp;; <span class="ui">Guide</span> en haut ouvre cette page.</p>
+    <p class="intro">Sur un tableau, <span class="path">⋯ → ⚙</span>. Les réglages sont propres à chaque appareil. Les vibrations et ce guide sont sous le ⚙ de l'écran d'accueil.</p>
     <h3>Toucher</h3>
     <table class="keys">
       <tr><th scope="row">Dessiner au doigt</th><td>iPad&nbsp;: désactivé, seul le Pencil dessine.</td></tr>
       <tr><th scope="row">Annuler à deux doigts</th><td>Active ou désactive le toucher à deux doigts pour annuler.</td></tr>
       <tr><th scope="row">Verrouiller la rotation</th><td>Deux doigts ne font plus pivoter le tableau.</td></tr>
       <tr><th scope="row">Rotation libre</th><td>Pivote tout de suite, sans se caler sur les quarts de tour.</td></tr>
-      <tr><th scope="row">Appui long pour sélectionner</th><td>Un appui long sur un élément le sélectionne.</td></tr>
     </table>
-    <h3>En dessinant</h3>
+    <h3>Éléments</h3>
     <table class="keys">
+      <tr><th scope="row">Appui long pour sélectionner</th><td>Un appui long sur un élément le sélectionne.</td></tr>
       <tr><th scope="row">Aligner sur les autres éléments</th><td>Lignes guides rouges pendant les déplacements.</td></tr>
+    </table>
+    <h3>Écran et son</h3>
+    <table class="keys">
       <tr><th scope="row">Masquer les barres en paysage</th><td>iPhone à l'horizontale&nbsp;: la barre du haut se cache pendant que tu dessines&nbsp;; un bouton la fait revenir.</td></tr>
-      <tr><th scope="row">Écran toujours allumé, Son en dessinant, Vibrations</th><td>Chacun activé ou désactivé. Vibrations&nbsp;: iPhone seulement.</td></tr>
+      <tr><th scope="row">Écran toujours allumé, Son en dessinant</th><td>Chacun activé ou désactivé.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Tableaux illimités</th><td>3 sont gratuits. Les tableaux supprimés récemment ne comptent pas.</td></tr>
       <tr><th scope="row">PDF</th><td>Tableaux depuis un PDF, et <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Calques</th><td>Plus d'un par tableau.</td></tr>
-      <tr><th scope="row">Formules mathématiques</th><td>L'éditeur de formules.</td></tr>
+      <tr><th scope="row">Formules et graphiques</th><td>L'éditeur de formules et celui de graphiques.</td></tr>
+      <tr><th scope="row">Autocollants</th><td>8 sont gratuits, Pro a les 36.</td></tr>
     </table>
     <p>Tout le reste est gratuit, et sans Pro tes tableaux et tes calques continuent de marcher. Tu as acheté Pro une fois dans un ancien Doodlepad&nbsp;? Tu le gardes.</p>
     <p class="tip"><strong>Nouvel appareil&nbsp;?</strong> ⭐ → <span class="ui">Restaurer les achats</span>, avec le même compte Apple. Pour résilier&nbsp;: <span class="ui">Gérer l'abonnement</span> au même endroit, ou tes abonnements dans l'app Réglages.</p>

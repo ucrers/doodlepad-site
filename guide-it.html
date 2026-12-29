@@ -37,6 +37,8 @@
     <li><a href="#images">Immagini</a></li>
     <li><a href="#mindmaps">Mappe mentali</a></li>
     <li><a href="#math">Formule matematiche</a></li>
+    <li><a href="#graphs">Grafici</a></li>
+    <li><a href="#tables">Tabelle</a></li>
     <li><a href="#ruler">Righello</a></li>
     <li><a href="#autoscroll">Auto-scroll</a></li>
     <li><a href="#pencil">Apple Pencil</a></li>
@@ -212,7 +214,7 @@
     <h3>La barra delle azioni</h3>
     <ul>
       <li><span class="ui">OK</span> <span class="ui">Selezione multipla</span></li>
-      <li>Per un solo tipo: <span class="ui">Modifica testo</span> <span class="ui">Modifica formula</span> <span class="ui">Rimuovi sfondo</span> (un'immagine) <span class="ui">Aggiungi nota adesiva</span> (un nodo della mappa) <span class="ui">Stacca dalla mappa</span></li>
+      <li>Per un solo tipo: <span class="ui">Modifica testo</span> <span class="ui">Modifica formula</span> <span class="ui">Modifica grafico</span> <span class="ui">Modifica tabella</span> <span class="ui">Rimuovi sfondo</span> (un'immagine) <span class="ui">Aggiungi nota adesiva</span> (un nodo della mappa) <span class="ui">Stacca dalla mappa</span></li>
       <li><span class="ui">Mantieni spessore linee</span> <span class="ui">Rifletti in orizzontale</span> <span class="ui">Rifletti in verticale</span></li>
       <li><span class="ui">Porta in primo piano</span> <span class="ui">Porta sullo sfondo</span> (all'interno del livello dell'elemento) <span class="ui">Elimina</span></li>
     </ul>
@@ -255,20 +257,23 @@
       <tr><th scope="row">Forma</th><td>Vedi <a href="#shapes">Forme</a>.</td></tr>
       <tr><th scope="row">Nota</th><td>Una nota su cui scrivere.</td></tr>
       <tr><th scope="row">Mappa mentale</th><td>Vedi <a href="#mindmaps">Mappe mentali</a>.</td></tr>
-      <tr><th scope="row">Immagine, Fotocamera</th><td>Una foto dalla tua libreria, o una nuova.</td></tr>
+      <tr><th scope="row">Immagine</th><td>Una foto dalla tua libreria, o uno <a href="#images">sticker</a>.</td></tr>
+      <tr><th scope="row">Fotocamera</th><td>Una foto nuova, o una <a href="#images">scansione</a>.</td></tr>
       <tr><th scope="row">Immagine IA</th><td>Vedi <a href="#images">Immagini</a>.</td></tr>
       <tr><th scope="row">Matematica<span class="pro">Pro</span></th><td>Vedi <a href="#math">Formule matematiche</a>.</td></tr>
+      <tr><th scope="row">Grafico<span class="pro">Pro</span></th><td>Vedi <a href="#graphs">Grafici</a>.</td></tr>
+      <tr><th scope="row">Tabella</th><td>Vedi <a href="#tables">Tabelle</a>.</td></tr>
     </table>
   </section>
 
   <section id="shapes">
     <h2>Forme</h2>
-    <p class="intro"><span class="path">＋ → Forma</span>: Linea, Freccia, Rettangolo, Cerchio, Triangolo, Stella e Fumetto.</p>
+    <p class="intro"><span class="path">＋ → Forma</span>: Linea, Freccia, Rettangolo, Cerchio, Triangolo, Rombo, Esagono, Stella e Fumetto.</p>
     <table class="keys">
       <tr><th scope="row">Colore</th><td><strong>Contorno</strong> e <strong>Riempimento</strong>, ciascuno un colore o Niente. Il pulsante di collegamento tiene il riempimento uguale al contorno; un cursore ne regola la trasparenza.</td></tr>
       <tr><th scope="row">Spessore</th><td>Lo spessore del contorno.</td></tr>
       <tr><th scope="row">Angoli</th><td>Arrotonda un rettangolo o un fumetto.</td></tr>
-      <tr><th scope="row">Lati</th><td>Un triangolo può avere fino a 12 lati.</td></tr>
+      <tr><th scope="row">Lati</th><td>Da 3 a 12, per un triangolo, un rombo o un esagono.</td></tr>
       <tr><th scope="row">Punte</th><td>Le punte di una stella.</td></tr>
       <tr><th scope="row">Frecce</th><td>Punte di freccia: Niente, Fine, Inizio o Entrambe.</td></tr>
     </table>
@@ -277,7 +282,9 @@
   <section id="images">
     <h2>Immagini</h2>
     <ul>
-      <li><span class="path">＋ → Immagine</span> o <span class="path">＋ → Fotocamera</span>. La sua scheda regola l'opacità.</li>
+      <li><span class="path">＋ → Immagine → Foto</span> o <span class="path">＋ → Fotocamera → Foto</span>. La sua scheda regola l'opacità.</li>
+      <li><strong>Scansiona:</strong> <span class="path">＋ → Fotocamera → Scansiona</span> trova un foglio di carta, lo raddrizza e uniforma la luce. Ogni pagina arriva come immagine.</li>
+      <li><strong>Sticker:</strong> <span class="path">＋ → Immagine</span>, sotto Foto. 8 sono gratis; quelli con una stella richiedono Pro. Sulla lavagna uno sticker è un'immagine come le altre.</li>
       <li><span class="ui">Rimuovi sfondo</span> tiene solo il soggetto di una foto. Funziona sul tuo dispositivo.</li>
       <li><span class="path">＋ → Immagine IA</span> crea un'immagine con Image Playground di Apple. Con qualcosa di selezionato, <span class="ui">Immagine IA</span> nel menu a pressione parte da lì.</li>
     </ul>
@@ -305,6 +312,26 @@
       <li>Tocca <span class="ui">Aggiungi</span>. Resta nitida a qualsiasi dimensione.</li>
     </ol>
     <p>Per cambiarla: selezionala, poi <span class="ui">Modifica formula</span>. La sua scheda regola il colore.</p>
+  </section>
+
+  <section id="graphs">
+    <h2>Grafici<span class="pro">Pro</span></h2>
+    <ol>
+      <li><span class="path">＋ → Grafico</span> apre l'editor dei grafici.</li>
+      <li>Scrivi una funzione di x, come x^2 o sin(x). <span class="ui">Aggiungi funzione</span> ne aggiunge un'altra, fino a tre, ognuna del suo colore.</li>
+      <li>Regola quanto si vede di x e di y, e la <span class="ui">Griglia</span>. Poi tocca <span class="ui">Aggiungi</span>.</li>
+    </ol>
+    <p>Per cambiarlo: selezionalo, poi <span class="ui">Modifica grafico</span>. Disegna funzioni y = … con x, e gli angoli sono in radianti.</p>
+  </section>
+
+  <section id="tables">
+    <h2>Tabelle</h2>
+    <ol>
+      <li><span class="path">＋ → Tabella</span> apre l'editor delle tabelle.</li>
+      <li>Regola <span class="ui">Righe</span> e <span class="ui">Colonne</span> con − e +, fino a 30 e 8, e scrivi nelle celle. Il tasto Avanti della tastiera passa alla cella successiva; dopo l'ultima aggiunge una riga.</li>
+      <li><span class="ui">Intestazione</span> rende la prima riga un'intestazione, del colore che scegli. Il pulsante accanto centra il testo. Poi tocca <span class="ui">Aggiungi</span>.</li>
+    </ol>
+    <p>Per cambiarla: selezionala, poi <span class="ui">Modifica tabella</span>.</p>
   </section>
 
   <section id="ruler">
@@ -348,7 +375,7 @@
     <ul>
       <li><span class="ui">Livelli</span> nella barra in alto. Quello evidenziato è <strong>attivo</strong>: le cose nuove vanno lì. Tocca un livello per renderlo attivo.</li>
       <li><span class="ui">Nuovo</span> ne aggiunge uno. Trascina la sua maniglia per spostarlo su o giù. La piccola matita lo rinomina.</li>
-      <li>Ogni livello: <strong>blocca</strong>, <strong>nascondi</strong>, <strong>elimina</strong>. Tieni premuto il suo nome per selezionare tutto ciò che contiene.</li>
+      <li>Ogni livello: <strong>blocca</strong>, <strong>nascondi</strong>, <strong>elimina</strong>. Tieni premuto il suo nome per aprire un menu: <span class="ui">Seleziona tutto</span>, o un solo tipo, come <span class="ui">Tratti</span> o <span class="ui">Testi</span>.</li>
       <li><span class="ui">Duplica livello</span> e <span class="ui">Unisci sotto</span>.</li>
       <li>Con qualcosa di selezionato, <span class="ui">Sposta selezione in …</span> lo mette nel livello attivo.</li>
     </ul>
@@ -359,7 +386,7 @@
     <ul>
       <li><span class="path">⋯ → Esporta immagine</span> (lavagne infinite) o <span class="path">⋯ → Esporta PDF</span> (lavagne con fogli), poi salva, stampa o invia.</li>
       <li>I livelli nascosti restano fuori.</li>
-      <li><span class="path">⋯ → Svuota lavagna</span> toglie tutto. Annulla lo riporta.</li>
+      <li><span class="path">⋯ → Svuota lavagna</span> toglie tutto, tranne ciò che è bloccato. Annulla lo riporta.</li>
     </ul>
   </section>
 
@@ -368,7 +395,8 @@
     <table class="keys">
       <tr><th scope="row">Tieni premuta una lavagna, o il suo ⋯</th><td>Rinomina, il suo colore, Duplica, Sposta in cartella, Elimina.</td></tr>
       <tr><th scope="row">Cartelle</th><td><span class="ui">Cartella ＋</span> nella riga in alto ne crea una. Tieni premuta una cartella per rinominarla, cambiarne il colore o eliminarla (le sue lavagne restano).</td></tr>
-      <tr><th scope="row">Cerca, Ordina</th><td>In alto. Ordina per Ultima modifica, Data di creazione o Nome.</td></tr>
+      <tr><th scope="row">Cerca, Ordina</th><td>In alto. Ordina per Modifica, Creazione o Nome.</td></tr>
+      <tr><th scope="row">⚙</th><td><span class="ui">Feedback aptico</span> attivo o no (solo iPhone), la <span class="ui">Guida</span> e <span class="ui">Privacy</span>.</td></tr>
       <tr><th scope="row">🗑 Eliminate di recente</th><td>Le lavagne restano 30 giorni. <span class="ui">Ripristina</span>, oppure <span class="ui">Elimina ora</span> per sempre.</td></tr>
     </table>
     <p>In una lavagna, <span class="ui">⋯</span> mostra il suo nome (la matita lo rinomina), le date, la dimensione e le pagine.</p>
@@ -387,20 +415,23 @@
 
   <section id="settings">
     <h2>Impostazioni</h2>
-    <p class="intro">Su una lavagna, <span class="path">⋯ → ⚙</span>. Le impostazioni valgono per dispositivo; <span class="ui">Guida</span> in alto apre questa pagina.</p>
+    <p class="intro">Su una lavagna, <span class="path">⋯ → ⚙</span>. Le impostazioni valgono per dispositivo. Il feedback aptico e questa guida sono nel ⚙ della schermata iniziale.</p>
     <h3>Tocco</h3>
     <table class="keys">
       <tr><th scope="row">Disegna con il dito</th><td>iPad: disattivato, disegna solo la Pencil.</td></tr>
       <tr><th scope="row">Tocco con due dita per annullare</th><td>Attiva o disattiva il tocco con due dita per annullare.</td></tr>
       <tr><th scope="row">Blocca rotazione</th><td>Due dita non ruotano la lavagna.</td></tr>
       <tr><th scope="row">Rotazione libera</th><td>Ruota subito, senza fermarsi ai quarti di giro.</td></tr>
-      <tr><th scope="row">Tieni premuto per selezionare</th><td>Tenere premuto un elemento lo seleziona.</td></tr>
     </table>
-    <h3>Mentre disegni</h3>
+    <h3>Elementi</h3>
     <table class="keys">
+      <tr><th scope="row">Tieni premuto per selezionare</th><td>Tenere premuto un elemento lo seleziona.</td></tr>
       <tr><th scope="row">Allinea agli altri elementi</th><td>Linee guida rosse mentre sposti le cose.</td></tr>
+    </table>
+    <h3>Schermo e suono</h3>
+    <table class="keys">
       <tr><th scope="row">Nascondi barre in orizzontale</th><td>iPhone in orizzontale: la barra in alto si nasconde mentre disegni; un pulsante la riporta.</td></tr>
-      <tr><th scope="row">Schermo sempre acceso, Suono del disegno, Feedback aptico</th><td>Ciascuno attivo o no. Feedback aptico: solo iPhone.</td></tr>
+      <tr><th scope="row">Schermo sempre acceso, Suono del disegno</th><td>Ciascuno attivo o no.</td></tr>
     </table>
   </section>
 
@@ -411,7 +442,8 @@
       <tr><th scope="row">Lavagne illimitate</th><td>3 sono gratis. Le lavagne in Eliminate di recente non contano.</td></tr>
       <tr><th scope="row">PDF</th><td>Lavagne da PDF e <span class="ui">+ PDF</span>.</td></tr>
       <tr><th scope="row">Livelli</th><td>Più di uno su una lavagna.</td></tr>
-      <tr><th scope="row">Formule matematiche</th><td>L'editor delle formule.</td></tr>
+      <tr><th scope="row">Formule e grafici</th><td>L'editor delle formule e quello dei grafici.</td></tr>
+      <tr><th scope="row">Sticker</th><td>8 sono gratis, Pro li ha tutti e 36.</td></tr>
     </table>
     <p>Tutto il resto è gratis, e senza Pro le tue lavagne e i tuoi livelli continuano a funzionare. Hai acquistato Pro una volta in un Doodlepad precedente? Resta tuo.</p>
     <p class="tip"><strong>Nuovo dispositivo?</strong> ⭐ → <span class="ui">Ripristina acquisti</span>, con lo stesso Account Apple. Per disdire: <span class="ui">Gestisci abbonamento</span> lì, oppure i tuoi abbonamenti nell'app Impostazioni.</p>
