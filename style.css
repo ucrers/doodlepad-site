@@ -1,7 +1,9 @@
 /* Doodlepad's site in the app's look (`Theme.swift`, "Sketchbook Soft"):
    warm paper with the board's dots, fine ink outlines, no shadows, sun
-   yellow for what's picked, rounded type. Light only, like the app. System
-   fonts only (nothing loaded from other servers). One reading column. */
+   yellow for what's picked, rounded type. Dark as the app's dark look when
+   the device is dark: no outlines, cards told by their lighter fill,
+   calmer colors; what lies on a color keeps the light look. System fonts
+   only (nothing loaded from other servers). One reading column. */
 :root {
   --paper: #F6F1E7;
   --card: #FFFDF8;
@@ -9,13 +11,47 @@
   --muted: #5E5A55;
   --sun: #FFD95E;
   --mint: #62D9A6;
+  /* Around cards and controls; words on a color; a key on a card. */
+  --outline: var(--ink);
+  --on-color: #26262C;
+  --key: var(--card);
+  --key-outline: color-mix(in srgb, var(--ink) 65%, transparent);
+  /* The icon at the top: its ground and its lines. */
+  --icon: var(--sun);
+  --icon-line: var(--ink);
+  /* How strong the sun lies behind words. */
+  --tint: 45%;
+  --tip: 28%;
+  --float: none;
   /* Theme.border (cards, big shapes) and Theme.line (small controls). */
   --border: 1.5px;
   --line: 1.2px;
   /* The app's marker: headings are marked with it. */
   --marker: color-mix(in srgb, var(--sun) 75%, transparent);
   --font: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color-scheme: light;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  /* The language list floats over the header, but isn't on its yellow. */
+  :root, .lang ul {
+    --paper: #26262C;
+    --card: #3A3A44;
+    --ink: #F6F2EA;
+    --muted: #B9B5AF;
+    --sun: #F2CC5A;
+    --mint: #55B890;
+    --outline: transparent;
+    --key: #51515E;
+    --key-outline: transparent;
+    --icon: #26262C;
+    --icon-line: var(--sun);
+    --marker: color-mix(in srgb, var(--sun) 40%, transparent);
+    --tint: 22%;
+    --tip: 14%;
+    --float: 0 6px 24px rgb(0 0 0 / 0.5);
+  }
+  /* On the yellow: the light look, still without outlines. */
+  header { --card: #FFFDF8; --ink: #26262C; }
 }
 
 * { box-sizing: border-box; }
@@ -39,11 +75,12 @@ main { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; 
    glow, here behind the title. */
 header {
   display: flex; align-items: center; gap: 16px;
-  padding: 20px 22px; border: var(--border) solid var(--ink); border-radius: 24px;
+  padding: 20px 22px; border: var(--border) solid var(--outline); border-radius: 24px;
   background:
     radial-gradient(ellipse 65% 85% at 32% 55%, color-mix(in srgb, white 45%, var(--sun)) 25%, transparent),
     url("motif.svg") right top / 720px 260px no-repeat,
     var(--sun);
+  color: var(--ink);
 }
 /* On a phone, a header with the language chip puts the icon and the chip
    in one row and the title under them (beside both, long titles broke). */
@@ -60,15 +97,15 @@ header {
   list-style: none; cursor: pointer;
   font-weight: 700; font-size: 15px; color: var(--ink);
   padding: 6px 12px; border-radius: 12px;
-  border: var(--line) solid var(--ink); background: var(--card);
+  border: var(--line) solid var(--outline); background: var(--card);
 }
 .lang summary::-webkit-details-marker { display: none; }
 .lang summary::after { content: " ▾"; }
 .lang[open] summary { background: color-mix(in srgb, var(--ink) 10%, var(--card)); }
 .lang ul {
   position: absolute; right: 0; top: calc(100% + 6px); z-index: 3;
-  list-style: none; margin: 0; padding: 6px; min-width: 140px;
-  background: var(--card); border: var(--border) solid var(--ink); border-radius: 16px;
+  list-style: none; margin: 0; padding: 6px; min-width: 140px; box-shadow: var(--float);
+  background: var(--card); border: var(--border) solid var(--outline); border-radius: 16px;
 }
 .lang a {
   display: block; padding: 6px 10px; border-radius: 10px;
@@ -79,11 +116,11 @@ header {
 /* The app icon: its d/p spiral, cropped to the mark (viewBox 12 12 76 76). */
 .badge {
   flex: none; width: 56px; height: 56px; border-radius: 14px;
-  background: var(--sun); border: var(--border) solid var(--ink);
+  background: var(--icon); border: var(--border) solid var(--outline);
   display: grid; place-items: center;
 }
 .badge svg { width: 36px; height: 36px; }
-.badge path { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.badge path { fill: none; stroke: var(--icon-line); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
 h1 {
   font-weight: 900; font-size: clamp(28px, 6vw, 40px);
   line-height: 1.1; margin: 0; text-wrap: balance;
@@ -94,13 +131,13 @@ h1 {
 main > nav { display: flex; flex-wrap: wrap; gap: 8px; }
 main > nav a {
   font-weight: 700; text-decoration: none; padding: 8px 16px; border-radius: 14px;
-  border: var(--line) solid var(--ink); background: var(--card);
+  border: var(--line) solid var(--outline); background: var(--card);
 }
 main > nav a:hover { background: color-mix(in srgb, var(--ink) 6%, var(--card)); }
-main > nav a[aria-current="page"] { background: var(--sun); }
+main > nav a[aria-current="page"] { background: var(--sun); color: var(--on-color); }
 
 .card {
-  background: var(--card); border: var(--border) solid var(--ink); border-radius: 20px;
+  background: var(--card); border: var(--border) solid var(--outline); border-radius: 20px;
   padding: 22px 24px; display: flex; flex-direction: column; gap: 14px;
 }
 .card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
@@ -110,11 +147,11 @@ main > nav a[aria-current="page"] { background: var(--sun); }
 .card ul li span { min-width: 0; }
 .tick {
   width: 22px; height: 22px; margin-top: 3px; border-radius: 50%;
-  background: var(--mint); border: var(--line) solid var(--ink);
+  background: var(--mint); border: var(--line) solid var(--outline);
   display: grid; place-items: center;
 }
 .tick svg { width: 12px; height: 12px; }
-.tick path { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.tick path { fill: none; stroke: var(--on-color); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 
 section { display: flex; flex-direction: column; gap: 10px; }
 /* Marked like the app's marker: a thick underline behind the lower half
@@ -143,7 +180,7 @@ section li > ul { margin-top: 6px; }
   width: 100%; display: flex; align-items: center; justify-content: space-between;
   font: 800 15px var(--font); color: var(--ink); cursor: pointer;
   padding: 11px 16px; border-radius: 14px; background: var(--card);
-  border: var(--border) solid var(--ink);
+  border: var(--border) solid var(--outline);
 }
 .sidebar-now { color: var(--muted); font-weight: 600; }
 .sidebar-toggle svg { flex: none; width: 14px; height: 14px; transition: transform 0.2s; }
@@ -151,7 +188,7 @@ section li > ul { margin-top: 6px; }
 .sidebar.open .sidebar-toggle svg { transform: rotate(180deg); }
 .side-toc {
   list-style: none; margin: 8px 0 0; padding: 8px; display: none;
-  background: var(--card); border: var(--border) solid var(--ink); border-radius: 16px;
+  background: var(--card); border: var(--border) solid var(--outline); border-radius: 16px;
   max-height: 70vh; overflow-y: auto;
 }
 .sidebar.open .side-toc { display: grid; gap: 2px; }
@@ -160,7 +197,7 @@ section li > ul { margin-top: 6px; }
   padding: 7px 12px; border-radius: 10px; border: var(--line) solid transparent; background: none;
 }
 .side-toc a:hover { background: color-mix(in srgb, var(--sun) 40%, transparent); }
-.side-toc a[aria-current="true"] { background: var(--sun); border-color: var(--ink); font-weight: 700; }
+.side-toc a[aria-current="true"] { background: var(--sun); color: var(--on-color); border-color: var(--outline); font-weight: 700; }
 /* The site's other pages under the sections, quieter: in the guide they
    left the top of the page (they took the room over its first section). */
 .side-sep { margin: 8px 12px; border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); }
@@ -175,7 +212,7 @@ section li > ul { margin-top: 6px; }
 .side-search {
   display: none; width: 100%; margin: 8px 0 0; padding: 9px 14px;
   font: 600 15px var(--font); color: var(--ink); background: var(--card);
-  border: var(--line) solid var(--ink); border-radius: 12px;
+  border: var(--line) solid var(--outline); border-radius: 12px;
 }
 .side-search::placeholder { color: var(--muted); }
 .side-search:focus { outline: 3px solid var(--sun); outline-offset: 1px; }
@@ -202,7 +239,7 @@ section li > ul { margin-top: 6px; }
 }
 .path {
   font-weight: 700;
-  background: color-mix(in srgb, var(--sun) 45%, transparent);
+  background: color-mix(in srgb, var(--sun) var(--tint), transparent);
   border-radius: 6px; padding: 0 4px;
 }
 /* The guide's text features. A button's name as a small key in the app's
@@ -211,24 +248,24 @@ section li > ul { margin-top: 6px; }
    thing (left) and what it does (right). */
 .ui {
   font-weight: 700; font-size: 0.9em; white-space: nowrap;
-  padding: 1px 7px; border-radius: 8px; background: var(--card);
-  border: var(--line) solid color-mix(in srgb, var(--ink) 65%, transparent);
+  padding: 1px 7px; border-radius: 8px; background: var(--key);
+  border: var(--line) solid var(--key-outline);
 }
 .intro { font-size: 18px; line-height: 1.5; }
 .tip {
-  background: color-mix(in srgb, var(--sun) 28%, var(--card));
-  border: var(--line) solid var(--ink); border-radius: 14px; padding: 12px 16px;
+  background: color-mix(in srgb, var(--sun) var(--tip), var(--card));
+  border: var(--line) solid var(--outline); border-radius: 14px; padding: 12px 16px;
 }
 .note { color: var(--muted); font-size: 15px; }
 .pro {
   display: inline-block; vertical-align: 3px; line-height: 1.4;
   font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
   padding: 1px 8px; margin-left: 6px; border-radius: 999px;
-  background: var(--sun); color: var(--ink); border: var(--line) solid var(--ink);
+  background: var(--sun); color: var(--on-color); border: var(--line) solid var(--outline);
 }
 .keys {
   width: 100%; border-collapse: separate; border-spacing: 0; font-size: 16px; line-height: 1.45;
-  background: var(--card); border: var(--border) solid var(--ink); border-radius: 14px; overflow: hidden;
+  background: var(--card); border: var(--border) solid var(--outline); border-radius: 14px; overflow: hidden;
 }
 .keys th, .keys td {
   text-align: left; vertical-align: top; padding: 9px 12px;
@@ -238,7 +275,7 @@ section li > ul { margin-top: 6px; }
 .keys th { width: 36%; font-weight: 700; }
 .email { font-weight: 700; user-select: all; -webkit-user-select: all; overflow-wrap: anywhere; }
 a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2.5px solid var(--ink); outline-offset: 2px; }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2.5px solid var(--outline); outline-offset: 2px; }
 
 footer {
   border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
